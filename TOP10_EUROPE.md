@@ -1,13 +1,13 @@
 # 🇪🇺 TOP 10 GitHub Certifications - Europe
 
-> Last updated: November 30, 2026 at 04:53 UTC
+> Last updated: December 01, 2026 at 12:42 UTC
 
 ## 🏆 Top 10 GitHub Certifications Leaders
 
 | Rank | Name | Badges | Company | Country |
 |------|------|--------|---------|---------|
 | 🥇 #1 | [Olivier Delmotte](https://www.credly.com/users/o.delmotte/badges) | 23 | Avanade | France |
-| 🥈 #2 | [Jesse Houwing](https://www.credly.com/users/jessehouwing/badges)<br>[Madis Kõosaar](https://www.credly.com/users/madis-koosaar/badges)<br>[Nico Orschel](https://www.credly.com/users/nico-orschel/badges)<br>[Till Spindler](https://www.credly.com/users/till-spindler/badges) | 22 | Xebia<br>Eficode<br>Xebia<br>Eficode | Netherlands<br>Estonia<br>Germany<br>Germany |
+| 🥈 #2 | [Jesse Houwing](https://www.credly.com/users/jessehouwing/badges)<br>[Madis Kõosaar](https://www.credly.com/users/madis-koosaar/badges)<br>[Till Spindler](https://www.credly.com/users/till-spindler/badges) | 22 | Xebia<br>Eficode<br>Eficode | Netherlands<br>Estonia<br>Germany |
 | 🥉 #3 | [Joas de Groot](https://www.credly.com/users/joas707/badges)<br>[Joost Voskuil](https://www.credly.com/users/joost-voskuil/badges)<br>[Rob Bos](https://www.credly.com/users/rob-bos/badges)<br>[Vincent Marchal](https://www.credly.com/users/vincent-marchal.87a05753/badges) | 21 | Xebia<br>Delta-N<br>Xebia<br>Avanade | Netherlands<br>Netherlands<br>Netherlands<br>France |
 | #4 | [Peter Szekeli](https://www.credly.com/users/peter-szekeli/badges) | 20 | Xebia | Netherlands |
 | #5 | [Marius Boden](https://www.credly.com/users/marius-boden/badges)<br>[Sujith Quintelier](https://www.credly.com/users/sujith/badges) | 19 | Xebia<br>Microsoft | Germany<br>Belgium |
@@ -23,7 +23,7 @@
 
 | Rank | Company | Total Badges | Certified Users |
 |------|---------|--------------|-----------------|
-| 🥇 #1 | Xebia | 239 | 13 |
+| 🥇 #1 | Xebia | 217 | 12 |
 | 🥈 #2 | Eficode | 90 | 5 |
 | 🥉 #3 | Avanade | 78 | 4 |
 | #4 | Delta-N | 39 | 2 |
@@ -35,18 +35,18 @@
 
 | Rank | Country | Total Badges | Certified Users |
 |------|---------|--------------|-----------------|
-| 🥇 #1 | United Kingdom | 1090 | 767 |
+| 🥇 #1 | United Kingdom | 1086 | 766 |
 | 🥈 #2 | Netherlands | 766 | 320 |
 | 🥉 #3 | Spain | 629 | 462 |
-| #4 | Germany | 583 | 355 |
+| #4 | Germany | 568 | 355 |
 | #5 | Poland | 490 | 300 |
 
 ---
 
 ## 📊 Statistics
 
-- **Total Certified Users**: 4,221
-- **Total Badges Earned**: 6,469
+- **Total Certified Users**: 4,219
+- **Total Badges Earned**: 6,447
 - **Average Badges per User**: 1.53
 - **Highest Badge Count**: 23
 
