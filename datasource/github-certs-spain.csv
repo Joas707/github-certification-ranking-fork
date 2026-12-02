@@ -1,18 +1,47 @@
 first_name,middle_name,last_name,badge_count,profile_url
+César,,Rodríguez,1,/users/cesar-rodriguez.bf11d4fd/badges
+Rodrigo,Fontes,Gueta,1,/users/rodrigo-fontes.a62a98e8/badges
+Iker,,Insua,1,/users/iker-insua.a23ade3b/badges
+Antonio,,Teruel,1,/users/antonio-teruel/badges
+Tomás,,Aguilar,1,/users/tomas-aguilar.1cfadeae/badges
+Diego,,Arroyo Portela,1,/users/diego-arroyo-portela/badges
+Francisco Javier,,Hidalga Merchán,1,/users/francisco-javier-hidalga-merchan/badges
+Blanca,,Martín,1,/users/blanca-martin.fb1cf98a/badges
+Carlos,,Aguado,1,/users/carlos-aguado.8010e5e2/badges
+Elena,,Guzmán Blanco,1,/users/elena-guzman-blanco.15ca9f9d/badges
+José Ángel,,Bermúdez Cortés,1,/users/jose-angel-bermudez-cortes.3e71866b/badges
+Enrique,,Adiego Cortes,4,/users/enrique-adiego-cortes/badges
+Jesus Angel,,Señoran Lopez,1,/users/jesus-angel-senoran-lopez/badges
+Ezequiel Salomon,,Campos Lopez,1,/users/ezequiel-salomon-campos-lopez.cd3d8224/badges
+MIGUEL,,MATARIN,1,/users/miguel.matarin/badges
+Fran,,Arboleya,1,/users/farboleya/badges
+Barbara,,Pulido Garcia-Duarte,1,/users/barbara-pulido-garcia-duarte/badges
+Imanol,,Valiente Martín,1,/users/imanol-valiente-martin/badges
+Jose Maria,,Flores Zazo,1,/users/jose-maria-flores-zazo/badges
+Guillermo,,Perez,1,/users/guillermo-perez.de6567d5/badges
+Carlos,,Molina Arcediano,3,/users/carlos-molina-arcediano/badges
+Alfredo,,Cuadrado,3,/users/alfredo-cuadrado/badges
+Alberto,,Roselló Martín,4,/users/alberto-rosello-martin/badges
+Juan,,Gomariz,3,/users/juan-gomariz/badges
+Harold,,Caicedo Torres,4,/users/harold-caicedo.3faaad59/badges
+Samuel,,Osorio Calvo,2,/users/samuel-osorio-calvo/badges
+Francisco,,Cosin,4,/users/fcosin/badges
+Melissa,,Urena,2,/users/melissa-urena.bb451eba/badges
+Papa Issa,,DIAKHATE,5,/users/paissad/badges
+Alfonso,,Palomino Romero,2,/users/alfonso-palomino-romero.2e53f689/badges
+Guillermo,,Rodriguez-Jurado,2,/users/guillermo-rodriguez-jurado/badges
+Jorge,,Hidalgo,2,/users/jorge-hidalgo.a980398d/badges
+Pablo,,Herrero,2,/users/pablofherrero/badges
 Pelayo,,Méndez González,1,/users/pelayo-mendez-gonzalez/badges
 Manuel,,Sánchez,2,/users/manuelsanchezrodriguez/badges
 Alberto,,Diaz Martin,2,/users/adiazcan/badges
-Papa Issa,,DIAKHATE,4,/users/paissad/badges
 Margarita,,Sanz,7,/users/margarita-sanz.8b60fc23/badges
-Samuel,,Osorio Calvo,1,/users/samuel-osorio-calvo/badges
 Francisco,,Calvo Vicente,5,/users/fcalvov/badges
-Francisco,,Cosin,3,/users/fcosin/badges
 Juanjo,,Carmena Ayuso,1,/users/juanjo-carmena-ayuso/badges
 David,,Oliva Paredes,1,/users/david-oliva-paredes/badges
 Diego,Miguel,Arostegui Galarza,2,/users/diego-miguel-arostegui/badges
 Cristina,,Infante,3,/users/cristina-infante.8c26db5e/badges
 Sergio,,Fernández Rubio,2,/users/sergio-fernandez-rubio.a04ec1b9/badges
-Melissa,,Urena,1,/users/melissa-urena.bb451eba/badges
 Bohdan,,Cherniak,1,/users/bohdan-cherniak/badges
 Miguel Angel,,Garcia Gomez,1,/users/miguel-angel-garcia-gomez.aa1e6d42/badges
 Raul,,Jimenez Martinez,1,/users/raul-jimenez-martinez/badges
@@ -84,7 +113,6 @@ SANTIAGO,,RODRIGUEZ,1,/users/santiago-rodriguez.da4a3611/badges
 Nicolas,,Palumbo,1,/users/nicolas-palumbo/badges
 Jose Antonio,,Muñoz Fuentes,1,/users/jose-antonio-munoz-fuentes/badges
 Diego,,Gerwig López,1,/users/diego-gerwig-lopez/badges
-Pablo,,Herrero,1,/users/pablofherrero/badges
 Javier,,Riesco,1,/users/javier-riesco.74bd9803/badges
 Marcos,,Hakeem,1,/users/marcos-hakeem/badges
 Fernando,,Lozano,1,/users/fernando-lozano.5c368774/badges
@@ -176,7 +204,6 @@ Felipe,,León Fernández,4,/users/felipe-leon-fernandez/badges
 Álvaro,,Vega Romero,1,/users/alvaro-vega-romero/badges
 Manuel,Alejandro,Argüello Henríquez,1,/users/jandrohen/badges
 Hector,,Tornos,2,/users/hector-tornos/badges
-Enrique,,Adiego Cortes,3,/users/enrique-adiego-cortes/badges
 Damián,,Pardiñas Rodríguez,1,/users/damian-pardinas-rodriguez/badges
 Armando Millán,,Guerra Escobar,1,/users/armando-millan-guerra-escobar/badges
 Jose Angel,,Ortiz Alhambra,1,/users/jose-angel-ortiz-alhambra/badges
@@ -242,7 +269,6 @@ Eloy,,Garoz,1,/users/eloy-garoz/badges
 Denys,,Revutskyi,2,/users/denys-revutskyi/badges
 Ángel David,,Sanchez Lopez,2,/users/angel-david-sanchez-lopez/badges
 Cristian,,Reyes Sáez,1,/users/cristian-reyes-saez/badges
-Alfredo,,Cuadrado,2,/users/alfredo-cuadrado/badges
 Guillermo,,Quintanar Sánchez,1,/users/guillermo-quintanar-sanchez/badges
 OSMANY,,GONZALEZ DE JUANA,1,/users/osmany-gonzalez-de-juana/badges
 Ramón,,Montoya,1,/users/ramon-montoya.72d083e0/badges
@@ -251,7 +277,6 @@ Jorge,,Bernal Segura,3,/users/jorge-bernal-segura/badges
 Ismael,,García,1,/users/ismael-garcia.2c940914/badges
 Jose,Manuel,Cuervo Muñoz,1,/users/j_cuervom/badges
 Raúl,(Dibildos),González,5,/users/raul-gonzalez.a95ba674/badges
-Guillermo,,Rodriguez-Jurado,2,/users/guillermo-rodriguez-jurado/badges
 Alberto,,Blanco Haddad,3,/users/alberto-blanco-haddad/badges
 Patcharida,,Pudpadee,1,/users/patcharida-pudpadee/badges
 Michelle,,Domínguez,2,/users/michelle-dominguez.4aa61a65/badges
@@ -262,7 +287,6 @@ Paris,,Martínez Ruiz,1,/users/paris-martinez-ruiz/badges
 Israel,,Solís Iglesias,1,/users/israel-solis-iglesias/badges
 Claudia,,Calvo,1,/users/claudia-calvo.4d5cda2d/badges
 Diego,,Martínez Machin,1,/users/diego-martinez-machin/badges
-Carlos,,Molina Arcediano,2,/users/carlos-molina-arcediano/badges
 Jesús,,Daza García,1,/users/jesus-daza-garcia/badges
 Jesús,,Gento,1,/users/jesus-gento/badges
 Ignacio,,Rubio Vázquez,1,/users/ignacio-rubio-vazquez/badges
@@ -304,9 +328,8 @@ Victor,Manuel,Varela,3,/users/vmvarela/badges
 Alberto,,de Manuel,1,/users/alberto-de-manuel/badges
 Mario,,Aguilera,1,/users/mario-aguilera.5288c784/badges
 Jesus,,Redondo,1,/users/jesus-redondo.f172940f/badges
-Alfonso,,Palomino Romero,1,/users/alfonso-palomino-romero.2e53f689/badges
 Miguel,,Bayon,1,/users/miguelbayon/badges
-Roberto,,Arocha,3,/users/roberto-arocha/badges
+Roberto,,Arocha,0,/users/roberto-arocha/badges
 Mario,,Rodríguez Hernández,5,/users/mario-rodriguez-hernandez/badges
 Jorge,,Quevedo Duran,3,/users/jorge-quevedo-duran/badges
 Javier,,Orbe Díez,1,/users/orbe/badges
@@ -380,20 +403,17 @@ Sergio,,Manchón Romero,1,/users/sergio-manchon-romero/badges
 Jesús,,Goterris Pitarch,1,/users/jesus-goterris-pitarch/badges
 Jesús,,Brey Fernandez,1,/users/jesus-brey-fernandez/badges
 Darian Marius,,Chirca,1,/users/darian-marius-chirca/badges
-Harold,,Caicedo Torres,3,/users/harold-caicedo.3faaad59/badges
 Miguel,,Valadez Cano,1,/users/miguel-valadez-cano/badges
 Iván,,Figueroa Morillo,1,/users/ivan-figueroa-morillo/badges
 José Manuel,,Corral,1,/users/jmanuelcorral/badges
 Lorenzo,,Reina Delgado,5,/users/lorenzo-reina-delgado/badges
 Rafael,,Molina Jimena,1,/users/rafael-molina-jimena/badges
 Jorge,,González Benítez,3,/users/jorge-gonzalez-benitez/badges
-Alberto,,Roselló Martín,3,/users/alberto-rosello-martin/badges
 Alessandro,,Tejero,2,/users/alessandro-tejero.561baaa5/badges
 Adrian,,Contreras,4,/users/adrian-contreras.18550597/badges
 Isabel María,,Román Cordero,2,/users/isabel-maria-roman-cordero.0f68b1b2/badges
 Daniel,,Rodriguez Muñoz,1,/users/daniel-rodriguez-munoz/badges
 Ruben,,Bezos Santiago,1,/users/ruben-bezos-santiago/badges
-Juan,,Gomariz,2,/users/juan-gomariz/badges
 Adrián,,Zen,2,/users/adrian-zen/badges
 Esteban Matías,,Bresba Nóbile,1,/users/esteban-matias-bresba-nobile/badges
 Raul,,Tallero Monge,1,/users/raul-tallero-monge/badges
@@ -412,7 +432,6 @@ Francisco Javier,,Garcia Moreda,1,/users/francisco-javier-garcia-moreda/badges
 Carlos,,Crespo Cambra,1,/users/carlos-crespo-cambra/badges
 Daita,,Hamaoka Barbosa,1,/users/daita-hamaoka-barbosa/badges
 Jaime,,Botía Lanzas,4,/users/jaime-botia-lanzas/badges
-Jorge,,Hidalgo,1,/users/jorge-hidalgo.a980398d/badges
 Cesar,,Alvarez Doval,1,/users/cesar-alvarez-doval/badges
 Chems eddine badre,,Serhiri,1,/users/chems-eddine-badre-serhiri/badges
 Adrián,,Pascual Pareja,1,/users/adrian-pascual-pareja/badges
@@ -444,7 +463,7 @@ Ignacio,,Alonso Portillo,2,/users/ignacio-alonso-portillo/badges
 Marian Dumitru,,Danci,2,/users/dumitrux/badges
 Antonio,,Guillen,2,/users/antonio.guillen/badges
 jesus,,rubio,1,/users/jesus-rubio.ec76bc34/badges
-Sara,,Guijarro Ahmed,1,/users/sara-guijarro-ahmed/badges
+Sara,,Guijarro Ahmed,3,/users/sara-guijarro-ahmed/badges
 Alvaro,,Pérez Rodrigo,1,/users/alvaro-perez-rodrigo/badges
 Adrián,,Partida Martos,1,/users/adrian-partida-martos/badges
 Tony,,Doval,1,/users/tony-doval.3d505ec6/badges
@@ -452,12 +471,12 @@ Ricard,,Larios Cuerba,1,/users/ricard-larios-cuerba/badges
 Antonio,,Rostaing,1,/users/antonio-rostaing/badges
 David,,Sancho,1,/users/david-sancho.18f20e4c/badges
 Andres,Francisco,Muñoz Echeverria,2,/users/andres-munoz-echeverria/badges
-Sean,,McCleary,0,/users/sean-mccleary.9c8c381b/badges
+Sean,,McCleary,3,/users/sean-mccleary.9c8c381b/badges
 Francisco de Paula,,Pérez León,2,/users/francisco-de-paula-perez-leon/badges
 Pablo,,Molina Mata,1,/users/pablo-molina-mata.77756838/badges
 Iker,,Obregon Reigosa,2,/users/iker-obregon-reigosa/badges
 Unai,,Zorrilla Castro,1,/users/unai-zorrilla-castro/badges
-Elena,,Batanero,1,/users/elena-batanero/badges
+Elena,,Batanero,3,/users/elena-batanero/badges
 unai,,Huete,2,/users/unai-huete/badges
 Raúl,,Piracés,3,/users/raul-piraces/badges
 Luis,,Fraile,3,/users/luis-fraile/badges
