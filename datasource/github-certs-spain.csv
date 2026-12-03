@@ -1,4 +1,16 @@
 first_name,middle_name,last_name,badge_count,profile_url
+Jorge,,Llacer,1,/users/jorge-llacer/badges
+Alejandro,,Manso Gonzalez,1,/users/alejandro-manso-gonzalez.1c208bc8/badges
+Alberto,,Gimenez,1,/users/alberto-gimenez.5212c2db/badges
+Manuel,,Sánchez,2,/users/manuelsanchezrodriguez/badges
+Hector,,Ruiz Martinez,1,/users/hector-ruiz-martinez/badges
+Juan,,de Miguel Veira,1,/users/juan-de-miguel-veira/badges
+Alfonso,,Alcalde,1,/users/alfonso-alcalde/badges
+Marc,,Rabell,1,/users/marc-rabell.0e7bcc6f/badges
+Francisco Javier,,Cano Fernández,1,/users/francisco-javier-cano-fernandez.d2456cde/badges
+Sergei,,Bakaev,1,/users/sergei-bakaev/badges
+Ihar,,Hukouski,1,/users/ihar-hukouski/badges
+Eduardo,,Prado Clemente,1,/users/eduardo-prado-clemente/badges
 César,,Rodríguez,1,/users/cesar-rodriguez.bf11d4fd/badges
 Rodrigo,Fontes,Gueta,1,/users/rodrigo-fontes.a62a98e8/badges
 Iker,,Insua,1,/users/iker-insua.a23ade3b/badges
@@ -33,7 +45,6 @@ Guillermo,,Rodriguez-Jurado,2,/users/guillermo-rodriguez-jurado/badges
 Jorge,,Hidalgo,2,/users/jorge-hidalgo.a980398d/badges
 Pablo,,Herrero,2,/users/pablofherrero/badges
 Pelayo,,Méndez González,1,/users/pelayo-mendez-gonzalez/badges
-Manuel,,Sánchez,2,/users/manuelsanchezrodriguez/badges
 Alberto,,Diaz Martin,2,/users/adiazcan/badges
 Margarita,,Sanz,7,/users/margarita-sanz.8b60fc23/badges
 Francisco,,Calvo Vicente,5,/users/fcalvov/badges
@@ -329,7 +340,7 @@ Alberto,,de Manuel,1,/users/alberto-de-manuel/badges
 Mario,,Aguilera,1,/users/mario-aguilera.5288c784/badges
 Jesus,,Redondo,1,/users/jesus-redondo.f172940f/badges
 Miguel,,Bayon,1,/users/miguelbayon/badges
-Roberto,,Arocha,0,/users/roberto-arocha/badges
+Roberto,,Arocha,3,/users/roberto-arocha/badges
 Mario,,Rodríguez Hernández,5,/users/mario-rodriguez-hernandez/badges
 Jorge,,Quevedo Duran,3,/users/jorge-quevedo-duran/badges
 Javier,,Orbe Díez,1,/users/orbe/badges

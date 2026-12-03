@@ -1,4 +1,7 @@
 first_name,middle_name,last_name,badge_count,profile_url
+Miguel,Angel,Rubiano,1,/users/miguel-angel-rubiano/badges
+William,,Leuro,1,/users/wleuro/badges
+Maria Victoria,,Valencia Arango,1,/users/maria-victoria-valencia-arango/badges
 Jeitson,,Barajas,1,/users/jeitson-barajas/badges
 Luis Augusto,,Alvarez Espitia,1,/users/luis-augusto-alvarez-espitia/badges
 Constanza,,Pinilla,1,/users/constanza-pinilla/badges
@@ -121,7 +124,7 @@ RICARDO,,CONTRERAS GARZON,2,/users/rickcontreras/badges
 Yennyfer,,Sanchez Ricardo,1,/users/yennyfer-sanchez-ricardo/badges
 Iván,Darío,Arroyave,2,/users/ivanarroyave/badges
 julian,,pulido gonzalez,2,/users/julian-pulido-gonzalez/badges
-MARCELA,,CANON,2,/users/marcela-canon/badges
+MARCELA,,CANON,0,/users/marcela-canon/badges
 John Jairo,,Riano Martinez,1,/users/john-jairo-riano-martinez/badges
 Juan,,Gómez,1,/users/juan-gomez.727cd499/badges
 Victor Alfonso,,Barrios Sereno,1,/users/victor-alfonso-barrios-sereno/badges
