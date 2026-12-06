@@ -1,6 +1,6 @@
 # � TOP 10 GitHub Certifications - Asia
 
-> Last updated: December 05, 2026 at 05:00 UTC
+> Last updated: December 06, 2026 at 04:39 UTC
 
 ## 🏆 Top 10 GitHub Certifications Leaders
 
@@ -34,7 +34,7 @@
 
 | Rank | Country | Total Badges | Certified Users |
 |------|---------|--------------|-----------------|
-| 🥇 #1 | India | 12496 | 10000 |
+| 🥇 #1 | India | 12497 | 10000 |
 | 🥈 #2 | Japan | 593 | 414 |
 | 🥉 #3 | Singapore | 306 | 255 |
 | #4 | Sri Lanka | 300 | 284 |
@@ -44,8 +44,8 @@
 
 ## 📊 Statistics
 
-- **Total Certified Users**: 12,240
-- **Total Badges Earned**: 15,248
+- **Total Certified Users**: 12,241
+- **Total Badges Earned**: 15,250
 - **Average Badges per User**: 1.25
 - **Highest Badge Count**: 21
 
