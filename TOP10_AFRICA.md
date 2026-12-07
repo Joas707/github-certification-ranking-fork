@@ -1,6 +1,6 @@
 # 🦁 TOP 10 GitHub Certifications - Africa
 
-> Last updated: December 06, 2026 at 04:39 UTC
+> Last updated: December 07, 2026 at 04:59 UTC
 
 ## 🏆 Top 10 GitHub Certifications Leaders
 
@@ -35,7 +35,7 @@
 |------|---------|--------------|-----------------|
 | 🥇 #1 | Nigeria | 507 | 390 |
 | 🥈 #2 | Egypt | 221 | 206 |
-| 🥉 #3 | Kenya | 153 | 129 |
+| 🥉 #3 | Kenya | 154 | 130 |
 | #4 | South Africa | 135 | 126 |
 | #5 | Morocco | 81 | 74 |
 

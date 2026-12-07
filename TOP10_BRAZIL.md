@@ -1,14 +1,14 @@
 # 🇧🇷 TOP 10 GitHub Certifications - Brazil
 
-> Last updated: December 06, 2026 at 04:38 UTC
+> Last updated: December 07, 2026 at 04:58 UTC
 
 ## 🏆 Top 10 GitHub Certifications Leaders
 
 | Rank | Name | Badges | Company | Country |
 |------|------|--------|---------|---------|
 | 🥇 #1 | [Felipe Augusto](https://www.credly.com/users/felipementel/badges)<br>[Gabriel Tramontin](https://www.credly.com/users/gabrieltramontin/badges) | 23 | Avanade<br>TD SYNNEX | Brazil<br>Brazil |
-| 🥈 #2 | [Andre Dias](https://www.credly.com/users/andredias/badges)<br>[Renan Evangelista Pereira](https://www.credly.com/users/renan-evangelista-pereira/badges) | 22 | Avanade<br>Avanade | Brazil<br>Brazil |
-| 🥉 #3 | [Clayton Rodrigues Souza](https://www.credly.com/users/clayton-souza/badges)<br>[Diego Giglioli](https://www.credly.com/users/diegolisboajj/badges) | 21 | Avanade<br>Avanade | Brazil<br>Brazil |
+| 🥈 #2 | [Andre Dias](https://www.credly.com/users/andredias/badges)<br>[Diego Giglioli](https://www.credly.com/users/diegolisboajj/badges)<br>[Renan Evangelista Pereira](https://www.credly.com/users/renan-evangelista-pereira/badges) | 22 | Avanade<br>Avanade<br>Avanade | Brazil<br>Brazil<br>Brazil |
+| 🥉 #3 | [Clayton Rodrigues Souza](https://www.credly.com/users/clayton-souza/badges) | 21 | Avanade | Brazil |
 | #4 | [Matheus Barros](https://www.credly.com/users/matheus-barros.1892a132/badges) | 19 | Avanade | Brazil |
 | #5 | [Joao Pedro Alexandre Vieira](https://www.credly.com/users/joao-pedro-alexandre-vieira/badges) | 18 | Avanade | Brazil |
 | #6 | [Andre Nunes](https://www.credly.com/users/andre-nunes.0d03ef9b/badges)<br>[Leonardo Vizagre](https://www.credly.com/users/leonardo.vizagre/badges)<br>[Luana Corrêa Vieira](https://www.credly.com/users/luana-vieira.36aca490/badges) | 17 | Avanade<br>Avanade<br>Avanade | Brazil<br>Brazil<br>Brazil |
@@ -23,7 +23,7 @@
 
 | Rank | Company | Total Badges | Certified Users |
 |------|---------|--------------|-----------------|
-| 🥇 #1 | Avanade | 269 | 15 |
+| 🥇 #1 | Avanade | 270 | 15 |
 | 🥈 #2 | ilegra | 29 | 2 |
 | 🥉 #3 | TD SYNNEX | 23 | 1 |
 | #4 | NTT DATA | 15 | 1 |
@@ -32,8 +32,8 @@
 
 ## 📊 Statistics
 
-- **Total Certified Users**: 1,555
-- **Total Badges Earned**: 2,221
+- **Total Certified Users**: 1,556
+- **Total Badges Earned**: 2,223
 - **Average Badges per User**: 1.43
 - **Highest Badge Count**: 23
 

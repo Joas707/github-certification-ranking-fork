@@ -1,6 +1,6 @@
 # 🇪🇺 TOP 10 GitHub Certifications - Europe
 
-> Last updated: December 06, 2026 at 04:38 UTC
+> Last updated: December 07, 2026 at 04:58 UTC
 
 ## 🏆 Top 10 GitHub Certifications Leaders
 
@@ -13,7 +13,7 @@
 | #5 | [Peter Szekeli](https://www.credly.com/users/peter-szekeli/badges) | 20 | Xebia | Netherlands |
 | #6 | [Julien Lebutte](https://www.credly.com/users/julienlebutte/badges)<br>[Marius Boden](https://www.credly.com/users/marius-boden/badges)<br>[Patrycja Kozak](https://www.credly.com/users/patrycja-kozak.2a2cf477/badges)<br>[Sujith Quintelier](https://www.credly.com/users/sujith/badges) | 19 | Avanade<br>Xebia<br>SoftwareOne<br>Microsoft | Belgium<br>Germany<br>Poland<br>Belgium |
 | #7 | [Fabian Biesheuvel](https://www.credly.com/users/fabian-biesheuvel/badges)<br>[Heidi Koivisto](https://www.credly.com/users/heidi-koivisto.dd513e2c/badges)<br>[Rimon Oz](https://www.credly.com/users/rimon-oz/badges) | 18 | Delta-N<br>Eficode<br> | Netherlands<br>Finland<br>Netherlands |
-| #8 | [Dennis Thie](https://www.credly.com/users/dennisthie/badges)<br>[Hidde de Smet](https://www.credly.com/users/hidde-de-smet/badges)<br>[Logan Farci](https://www.credly.com/users/logan-farci/badges)<br>[Raymond Splinter](https://www.credly.com/users/raymond-splinter/badges)<br>[Toni Laakso](https://www.credly.com/users/toni-laakso/badges)<br>[Victor de Baare](https://www.credly.com/users/victor-de-baare/badges) | 17 | Xebia<br>Xebia<br><br>Xebia<br>TLXO Creative Services<br>Xebia | Netherlands<br>Netherlands<br>Belgium<br>Netherlands<br>Finland<br>Netherlands |
+| #8 | [Dennis Thie](https://www.credly.com/users/dennisthie/badges)<br>[Hidde de Smet](https://www.credly.com/users/hidde-de-smet/badges)<br>[Logan Farci](https://www.credly.com/users/logan-farci/badges)<br>[Raymond Splinter](https://www.credly.com/users/raymond-splinter/badges)<br>[Toni Laakso](https://www.credly.com/users/toni-laakso/badges)<br>[Victor de Baare](https://www.credly.com/users/victor-de-baare/badges) | 17 | Xebia<br>Xebia<br>Avanade<br>Xebia<br>TLXO Creative Services<br>Xebia | Netherlands<br>Netherlands<br>Belgium<br>Netherlands<br>Finland<br>Netherlands |
 | #9 | [Alexandru Lazarescu](https://www.credly.com/users/alexandru-lazarescu/badges)<br>[Anne Meijer](https://www.credly.com/users/anne-meijer/badges)<br>[Magnus Timner](https://www.credly.com/users/magnus-timner.ddd6329c/badges) | 16 | Xebia<br>Xebia<br>Eficode | Netherlands<br>Netherlands<br>Sweden |
 | #10 | [Fokko Veegens](https://www.credly.com/users/fokko-veegens/badges) | 15 | Xebia | Netherlands |
 
@@ -24,8 +24,8 @@
 | Rank | Company | Total Badges | Certified Users |
 |------|---------|--------------|-----------------|
 | 🥇 #1 | Xebia | 240 | 13 |
-| 🥈 #2 | Eficode | 80 | 4 |
-| 🥉 #3 | Avanade | 65 | 3 |
+| 🥈 #2 | Avanade | 82 | 4 |
+| 🥉 #3 | Eficode | 80 | 4 |
 | #4 | Delta-N | 39 | 2 |
 | #5 | Microsoft<br>SoftwareOne | 19 | 1<br>1 |
 
@@ -35,9 +35,9 @@
 
 | Rank | Country | Total Badges | Certified Users |
 |------|---------|--------------|-----------------|
-| 🥇 #1 | United Kingdom | 1141 | 797 |
+| 🥇 #1 | United Kingdom | 1142 | 799 |
 | 🥈 #2 | Netherlands | 797 | 337 |
-| 🥉 #3 | Spain | 679 | 493 |
+| 🥉 #3 | Spain | 681 | 495 |
 | #4 | Germany | 657 | 397 |
 | #5 | Poland | 517 | 310 |
 
@@ -45,9 +45,9 @@
 
 ## 📊 Statistics
 
-- **Total Certified Users**: 4,459
-- **Total Badges Earned**: 6,937
-- **Average Badges per User**: 1.56
+- **Total Certified Users**: 4,463
+- **Total Badges Earned**: 6,936
+- **Average Badges per User**: 1.55
 - **Highest Badge Count**: 24
 
 ---
