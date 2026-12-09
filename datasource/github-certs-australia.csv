@@ -1,4 +1,5 @@
 first_name,middle_name,last_name,badge_count,profile_url
+Nathan,,Chau,4,/users/nathanchau/badges
 Harish,,Ramamurthi,1,/users/harish-ramamurthi.ddbc2d5c/badges
 Boris,,Jelic,1,/users/boris-jelic/badges
 Luke,,Breckenridge,1,/users/luke-breckenridge/badges
@@ -62,7 +63,6 @@ Martin,,Leung,1,/users/martin-leung.f8966d54/badges
 Jorge,,Arias,2,/users/jorge-arias.9a16e7f2/badges
 Chris,,Cooke,1,/users/chris-cooke.ed28873d/badges
 Hung,,Dinh,1,/users/hungo/badges
-Nathan,,Chau,3,/users/nathanchau/badges
 Marco,,Celon,13,/users/marco-celon.53bc8019/badges
 Catherine,,King,1,/users/catherine-king.04454e18/badges
 Sneha,,Chow,2,/users/sneha-chow/badges
@@ -390,7 +390,7 @@ ruokai,,lai,1,/users/ruokai-lai.e0afef81/badges
 Ji,,Yao,1,/users/ji-yao.b4fd82f0/badges
 Arthur,,Rimbun,1,/users/arthur-rimbun/badges
 Jun,,Li,1,/users/jun-li.6eb60439/badges
-Jeremy,,Lee,3,/users/jeremy-lee.045b8358/badges
+Jeremy,,Lee,0,/users/jeremy-lee.045b8358/badges
 Rodney,,Almeida,1,/users/rodney-almeida/badges
 Kevin,,He,1,/users/kevin-he.adc6f212/badges
 Lucas,,Zeng,1,/users/lucas-zeng.cffb00b9/badges
