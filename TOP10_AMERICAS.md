@@ -1,6 +1,6 @@
 # 🗽 TOP 10 GitHub Certifications - Americas
 
-> Last updated: December 09, 2026 at 08:19 UTC
+> Last updated: December 10, 2026 at 11:51 UTC
 
 ## 🏆 Top 10 GitHub Certifications Leaders
 
@@ -15,7 +15,7 @@
 | #7 | [Andre Nunes](https://www.credly.com/users/andre-nunes.0d03ef9b/badges)<br>[Evan Allen](https://www.credly.com/users/evan_allen/badges)<br>[Leonardo Vizagre](https://www.credly.com/users/leonardo.vizagre/badges)<br>[Luana Corrêa Vieira](https://www.credly.com/users/luana-vieira.36aca490/badges) | 17 | Avanade<br>Xebia<br>Avanade<br>Avanade | Brazil<br>United States<br>Brazil<br>Brazil |
 | #8 | [Caio Vianna Vieira](https://www.credly.com/users/caio-vianna.b6440384/badges) | 16 | Avanade | Brazil |
 | #9 | [Daniel Alonso Oliveira Soares](https://www.credly.com/users/dalonsw/badges)<br>[Davi Santos](https://www.credly.com/users/davisantos/badges)<br>[Jânio Santos](https://www.credly.com/users/janio-santos-silva/badges)<br>[rich schwarz](https://www.credly.com/users/rich-schwarz/badges) | 15 | ilegra<br>Avanade<br>NTT DATA<br>Xebia | Brazil<br>Brazil<br>Brazil<br>United States |
-| #10 | [Benjamin Marsteau](https://www.credly.com/users/bmarsteau/badges)<br>[Bill Schneider](https://www.credly.com/users/bill-schneider.7f045131/badges)<br>[Climon Galunza](https://www.credly.com/users/climon-galunza/badges)<br>[Francisco Nascimento](https://www.credly.com/users/francisco-nascimento.f7a5a9f3/badges)<br>[Lautaro Orellano](https://www.credly.com/users/lautaro-orellano/badges)<br>[Lucas Ludicsa](https://www.credly.com/users/lucas-ludicsa/badges)<br>[Yan Borowski Machado](https://www.credly.com/users/yan-borowski-machado/badges) | 14 | Wepoint<br><br>Xebia<br>Avanade<br><br>ilegra<br>Avanade | Canada<br>United States<br>United States<br>Brazil<br>Argentina<br>Brazil<br>Brazil |
+| #10 | [Bill Schneider](https://www.credly.com/users/bill-schneider.7f045131/badges)<br>[Climon Galunza](https://www.credly.com/users/climon-galunza/badges)<br>[Francisco Nascimento](https://www.credly.com/users/francisco-nascimento.f7a5a9f3/badges)<br>[Lautaro Orellano](https://www.credly.com/users/lautaro-orellano/badges)<br>[Lucas Ludicsa](https://www.credly.com/users/lucas-ludicsa/badges)<br>[Yan Borowski Machado](https://www.credly.com/users/yan-borowski-machado/badges) | 14 | <br>Xebia<br>Avanade<br><br>ilegra<br>Avanade | United States<br>United States<br>Brazil<br>Argentina<br>Brazil<br>Brazil |
 
 ---
 
@@ -35,9 +35,9 @@
 
 | Rank | Country | Total Badges | Certified Users |
 |------|---------|--------------|-----------------|
-| 🥇 #1 | United States | 4405 | 2975 |
-| 🥈 #2 | Brazil | 2228 | 1559 |
-| 🥉 #3 | Canada | 805 | 586 |
+| 🥇 #1 | United States | 4414 | 2976 |
+| 🥈 #2 | Brazil | 2230 | 1560 |
+| 🥉 #3 | Canada | 805 | 587 |
 | #4 | Mexico | 664 | 482 |
 | #5 | Peru | 499 | 416 |
 
@@ -45,8 +45,8 @@
 
 ## 📊 Statistics
 
-- **Total Certified Users**: 7,150
-- **Total Badges Earned**: 9,984
+- **Total Certified Users**: 7,157
+- **Total Badges Earned**: 10,000
 - **Average Badges per User**: 1.40
 - **Highest Badge Count**: 23
 
