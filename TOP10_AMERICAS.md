@@ -1,6 +1,6 @@
 # 🗽 TOP 10 GitHub Certifications - Americas
 
-> Last updated: December 11, 2026 at 12:36 UTC
+> Last updated: December 12, 2026 at 12:47 UTC
 
 ## 🏆 Top 10 GitHub Certifications Leaders
 
@@ -35,8 +35,8 @@
 
 | Rank | Country | Total Badges | Certified Users |
 |------|---------|--------------|-----------------|
-| 🥇 #1 | United States | 4419 | 2977 |
-| 🥈 #2 | Brazil | 2226 | 1559 |
+| 🥇 #1 | United States | 4420 | 2977 |
+| 🥈 #2 | Brazil | 2234 | 1561 |
 | 🥉 #3 | Canada | 805 | 587 |
 | #4 | Mexico | 664 | 482 |
 | #5 | Peru | 499 | 416 |
@@ -45,8 +45,8 @@
 
 ## 📊 Statistics
 
-- **Total Certified Users**: 7,157
-- **Total Badges Earned**: 10,001
+- **Total Certified Users**: 7,160
+- **Total Badges Earned**: 10,011
 - **Average Badges per User**: 1.40
 - **Highest Badge Count**: 23
 
