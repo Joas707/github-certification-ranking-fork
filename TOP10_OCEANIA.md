@@ -1,6 +1,6 @@
 # 🌊 TOP 10 GitHub Certifications - Oceania
 
-> Last updated: December 12, 2026 at 12:48 UTC
+> Last updated: December 13, 2026 at 10:38 UTC
 
 ## 🏆 Top 10 GitHub Certifications Leaders
 
