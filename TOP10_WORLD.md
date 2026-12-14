@@ -1,13 +1,13 @@
 # 🌍 TOP 10 GitHub Certifications - Global
 
-> Last updated: December 13, 2026 at 10:38 UTC
+> Last updated: December 14, 2026 at 11:23 UTC
 
 ## 🏆 Top 10 GitHub Certifications Leaders
 
 | Rank | Name | Badges | Company | Country |
 |------|------|--------|---------|---------|
-| 🥇 #1 | [Olivier Delmotte](https://www.credly.com/users/o.delmotte/badges) | 24 | Avanade | France |
-| 🥈 #2 | [Felipe Augusto](https://www.credly.com/users/felipementel/badges)<br>[Gabriel Tramontin](https://www.credly.com/users/gabrieltramontin/badges)<br>[Madis Kõosaar](https://www.credly.com/users/madis-koosaar/badges)<br>[Till Spindler](https://www.credly.com/users/till-spindler/badges) | 23 | Avanade<br>TD SYNNEX<br>Eficode<br>Eficode | Brazil<br>Brazil<br>Estonia<br>Germany |
+| 🥇 #1 | [Gabriel Tramontin](https://www.credly.com/users/gabrieltramontin/badges)<br>[Olivier Delmotte](https://www.credly.com/users/o.delmotte/badges) | 24 | TD SYNNEX<br>Avanade | Brazil<br>France |
+| 🥈 #2 | [Felipe Augusto](https://www.credly.com/users/felipementel/badges)<br>[Madis Kõosaar](https://www.credly.com/users/madis-koosaar/badges)<br>[Till Spindler](https://www.credly.com/users/till-spindler/badges) | 23 | Avanade<br>Eficode<br>Eficode | Brazil<br>Estonia<br>Germany |
 | 🥉 #3 | [Andre Dias](https://www.credly.com/users/andredias/badges)<br>[Diego Giglioli](https://www.credly.com/users/diegolisboajj/badges)<br>[Jesse Houwing](https://www.credly.com/users/jessehouwing/badges)<br>[Nico Orschel](https://www.credly.com/users/nico-orschel/badges)<br>[Renan Evangelista Pereira](https://www.credly.com/users/renan-evangelista-pereira/badges)<br>[Vincent Marchal](https://www.credly.com/users/vincent-marchal.87a05753/badges) | 22 | Avanade<br>Avanade<br>Xebia<br>Xebia<br>Avanade<br>Avanade | Brazil<br>Brazil<br>Netherlands<br>Germany<br>Brazil<br>France |
 | #4 | [Akshay Algeri](https://www.credly.com/users/akshay-algeri/badges)<br>[Clayton Rodrigues Souza](https://www.credly.com/users/clayton-souza/badges)<br>[Joas de Groot](https://www.credly.com/users/joas707/badges)<br>[Joost Voskuil](https://www.credly.com/users/joost-voskuil/badges)<br>[Rob Bos](https://www.credly.com/users/rob-bos/badges) | 21 | Canarys Automations Limited<br>Avanade<br>Xebia<br>Delta-N<br>Xebia | India<br>Brazil<br>Netherlands<br>Netherlands<br>Netherlands |
 | #5 | [Barnes Chism](https://www.credly.com/users/barnes-chism/badges)<br>[Peter Szekeli](https://www.credly.com/users/peter-szekeli/badges)<br>[Rajesh C N](https://www.credly.com/users/rajesh-c-n/badges) | 20 | Xebia<br>Xebia<br>Xebia | United States<br>Netherlands<br>India |
@@ -15,7 +15,7 @@
 | #7 | [Dasari Ramesh Kumar](https://www.credly.com/users/ramesh.dasari/badges)<br>[Fabian Biesheuvel](https://www.credly.com/users/fabian-biesheuvel/badges)<br>[Heidi Koivisto](https://www.credly.com/users/heidi-koivisto.dd513e2c/badges)<br>[Joao Pedro Alexandre Vieira](https://www.credly.com/users/joao-pedro-alexandre-vieira/badges)<br>[Kaan Turgut](https://www.credly.com/users/hkaanturgut/badges)<br>[Niranjana K](https://www.credly.com/users/niranjana-koni/badges)<br>[Rimon Oz](https://www.credly.com/users/rimon-oz/badges) | 18 | Xebia<br>Delta-N<br>Eficode<br>Avanade<br>Lenovo<br>Canarys Automations Limited<br> | India<br>Netherlands<br>Finland<br>Brazil<br>Canada<br>India<br>Netherlands |
 | #8 | [Andre Nunes](https://www.credly.com/users/andre-nunes.0d03ef9b/badges)<br>[Dennis Thie](https://www.credly.com/users/dennisthie/badges)<br>[Evan Allen](https://www.credly.com/users/evan_allen/badges)<br>[GOLLAVATHINI SHESHU](https://www.credly.com/users/gollavathini-sheshu/badges)<br>[Hidde de Smet](https://www.credly.com/users/hidde-de-smet/badges)<br>[Leonardo Vizagre](https://www.credly.com/users/leonardo.vizagre/badges)<br>[Logan Farci](https://www.credly.com/users/logan-farci/badges)<br>[Luana Corrêa Vieira](https://www.credly.com/users/luana-vieira.36aca490/badges)<br>[Magnus Timner](https://www.credly.com/users/magnus-timner.ddd6329c/badges)<br>[Raghavendra Shirashyad](https://www.credly.com/users/raghavendra-shirashyad/badges)<br>[Raymond Splinter](https://www.credly.com/users/raymond-splinter/badges)<br>[Toni Laakso](https://www.credly.com/users/toni-laakso/badges)<br>[Victor de Baare](https://www.credly.com/users/victor-de-baare/badges) | 17 | Avanade<br>Xebia<br>Xebia<br><br>Xebia<br>Avanade<br>Avanade<br>Avanade<br>Eficode<br>Canarys Automations Limited<br>Xebia<br>TLXO Creative Services<br>Xebia | Brazil<br>Netherlands<br>United States<br>India<br>Netherlands<br>Brazil<br>Belgium<br>Brazil<br>Sweden<br>India<br>Netherlands<br>Finland<br>Netherlands |
 | #9 | [Adithya MS](https://www.credly.com/users/adithya-ms.f90708a6/badges)<br>[Alexandru Lazarescu](https://www.credly.com/users/alexandru-lazarescu/badges)<br>[Anne Meijer](https://www.credly.com/users/anne-meijer/badges)<br>[Arpit Jere](https://www.credly.com/users/arpit-jere/badges)<br>[Caio Vianna Vieira](https://www.credly.com/users/caio-vianna.b6440384/badges)<br>[Dheeraj Kumar Sah](https://www.credly.com/users/dheeraj-sah.db746fda/badges)<br>[KURUVA SANDEEP](https://www.credly.com/users/kuruva-sandeep.62288725/badges)<br>[NIKHIL GOWDA N](https://www.credly.com/users/nikhil-gowda-n/badges)<br>[Prateek Rai Srivastav](https://www.credly.com/users/prateek-rai-srivastav.78e79fcf/badges)<br>[Praveen Huliyappanavar](https://www.credly.com/users/praveen-huliyappanavar/badges)<br>[Shiva Sagar M](https://www.credly.com/users/shiva-sagar-m.9963b9a5/badges) | 16 | Canarys Automations Limited<br>Xebia<br>Xebia<br>Canarys Automations Limited<br>Avanade<br>Canarys Automations Limited<br>Canarys Automations Limited<br>Canarys Automations Limited<br>Canarys Automations Limited<br>Canarys Automations Limited<br>Canarys Automations Limited | India<br>Netherlands<br>Netherlands<br>India<br>Brazil<br>India<br>India<br>India<br>India<br>India<br>India |
-| #10 | [Akshay Hosur](https://www.credly.com/users/akshay-hosur/badges)<br>[Daniel Alonso Oliveira Soares](https://www.credly.com/users/dalonsw/badges)<br>[Davi Santos](https://www.credly.com/users/davisantos/badges)<br>[Fokko Veegens](https://www.credly.com/users/fokko-veegens/badges)<br>[Jaina Vinod Kumar](https://www.credly.com/users/jaina-vinod-kumar/badges)<br>[Jânio Santos](https://www.credly.com/users/janio-santos-silva/badges)<br>[Mihir Kulkarni](https://www.credly.com/users/mihir-kulkarni.00d25bea/badges)<br>[Praveen K Rugi](https://www.credly.com/users/praveen-rugi.9753a90e/badges)<br>[rich schwarz](https://www.credly.com/users/rich-schwarz/badges)<br>[Sukumar Poreddy](https://www.credly.com/users/sukumar-poreddy/badges) | 15 | Canarys Automations Limited<br>ilegra<br>Avanade<br>Xebia<br>Canarys Automations Limited<br>NTT DATA<br>XPT Software<br>Canarys Automations Limited<br>Xebia<br>InfoMagnus | India<br>Brazil<br>Brazil<br>Netherlands<br>India<br>Brazil<br>India<br>India<br>United States<br>India |
+| #10 | [Akshay Hosur](https://www.credly.com/users/akshay-hosur/badges)<br>[Daniel Alonso Oliveira Soares](https://www.credly.com/users/dalonsw/badges)<br>[Davi Santos](https://www.credly.com/users/davisantos/badges)<br>[Fokko Veegens](https://www.credly.com/users/fokko-veegens/badges)<br>[Jaina Vinod Kumar](https://www.credly.com/users/jaina-vinod-kumar/badges)<br>[Jânio Santos](https://www.credly.com/users/janio-santos-silva/badges)<br>[Mihir Kulkarni](https://www.credly.com/users/mihir-kulkarni.00d25bea/badges)<br>[Praveen K Rugi](https://www.credly.com/users/praveen-rugi.9753a90e/badges)<br>[rich schwarz](https://www.credly.com/users/rich-schwarz/badges)<br>[Rohit Kale](https://www.credly.com/users/rohit-kale.bf353f89/badges)<br>[Sukumar Poreddy](https://www.credly.com/users/sukumar-poreddy/badges) | 15 | Canarys Automations Limited<br>ilegra<br>Avanade<br>Xebia<br>Canarys Automations Limited<br>NTT DATA<br>XPT Software<br>Canarys Automations Limited<br>Xebia<br><br>InfoMagnus | India<br>Brazil<br>Brazil<br>Netherlands<br>India<br>Brazil<br>India<br>India<br>United States<br>India<br>India |
 
 ---
 
@@ -35,18 +35,18 @@
 
 | Rank | Country | Total Badges | Certified Users |
 |------|---------|--------------|-----------------|
-| 🥇 #1 | India | 12508 | 10000 |
-| 🥈 #2 | United States | 4421 | 2977 |
-| 🥉 #3 | Brazil | 2230 | 1560 |
-| #4 | United Kingdom | 1147 | 801 |
-| #5 | Canada | 805 | 587 |
+| 🥇 #1 | India | 12514 | 10000 |
+| 🥈 #2 | United States | 4425 | 2979 |
+| 🥉 #3 | Brazil | 2236 | 1563 |
+| #4 | United Kingdom | 1150 | 805 |
+| #5 | Canada | 806 | 588 |
 
 ---
 
 ## 📊 Statistics
 
-- **Total Certified Users**: 25,699
-- **Total Badges Earned**: 34,487
+- **Total Certified Users**: 25,715
+- **Total Badges Earned**: 34,500
 - **Average Badges per User**: 1.34
 - **Highest Badge Count**: 24
 

@@ -1,5 +1,5 @@
 first_name,middle_name,last_name,badge_count,profile_url
-Roy,,Sabag,1,/users/roy-sabag/badges
+Roy,,Sabag,0,/users/roy-sabag/badges
 Roni,,Frenkel,2,/users/roni-frenkel/badges
 Daniel,,Cohen,4,/users/daniel-cohen.f0144a1f/badges
 Ayelet,,Lev,1,/users/ayelet-lev.f7c3a6b6/badges
@@ -18,7 +18,7 @@ Lior,,Yantovski,3,/users/lior-yantovski/badges
 Nir,,Chen,1,/users/nir-chen/badges
 Lejb,,Golovatyi,1,/users/lejb-golovatyi/badges
 Lior,,Dux,5,/users/lior-dux/badges
-Tal,,Giladi,1,/users/tal-giladi/badges
+Tal,,Giladi,0,/users/tal-giladi/badges
 Asaf,,Zenou,1,/users/asaf-zenou/badges
 Hagai,,Astrin,1,/users/hagai-astrin/badges
 Baruch,,Bazak,2,/users/baruch-bazak/badges
