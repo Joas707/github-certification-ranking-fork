@@ -1,4 +1,9 @@
 first_name,middle_name,last_name,badge_count,profile_url
+jeanpaul,,keybets,1,/users/jeanpaul-keybets/badges
+Jesse,,Houwing,23,/users/jessehouwing/badges
+Rob,,Bos,22,/users/rob-bos/badges
+Fabian,,Biesheuvel,19,/users/fabian-biesheuvel/badges
+Raymond,,Splinter,18,/users/raymond-splinter/badges
 Douwe,,van de Ruit,1,/users/douwe-van-de-ruit.ad23de50/badges
 Misha,,Krug,1,/users/misha-krug/badges
 Dmytro,,Tielnyi,1,/users/dmytro-tielnyi.8e95ae4d/badges
@@ -44,13 +49,9 @@ Robert,,de Veen,1,/users/robert-de-veen/badges
 Matthijs,,van der Veer,3,/users/matthijsvdveer/badges
 Victor,,de Baare,17,/users/victor-de-baare/badges
 Gerrit Johannes,,de Graaf,2,/users/gerrit-johannes-de-graaf/badges
-Raymond,,Splinter,17,/users/raymond-splinter/badges
 Dennis,,Thie,17,/users/dennisthie/badges
-Fabian,,Biesheuvel,18,/users/fabian-biesheuvel/badges
 Joost,,Voskuil,21,/users/joost-voskuil/badges
-Rob,,Bos,21,/users/rob-bos/badges
 Fokko,,Veegens,15,/users/fokko-veegens/badges
-Jesse,,Houwing,22,/users/jessehouwing/badges
 Hidde,,de Smet,17,/users/hidde-de-smet/badges
 Brent,,Beer,1,/users/brent-beer.4ee43dc3/badges
 Hendrik,,Bruinsma,13,/users/hbruinsma/badges
@@ -69,7 +70,7 @@ Jasper,,Gilhuis,3,/users/jasper-gilhuis/badges
 Max,,Verhorst,1,/users/max-verhorst/badges
 Zen,,van Riel,1,/users/zen-van-riel/badges
 Bas,,van de Sande,7,/users/bas-van-de-sande/badges
-Remco,,Eissing,3,/users/remco-eissing/badges
+Remco,,Eissing,0,/users/remco-eissing/badges
 Jonathan,,Reid,3,/users/jonathan-reid.a8724287/badges
 Robin,,van Rooij,1,/users/robin-van-rooij/badges
 Maya,,Elasmar,1,/users/maya-elasmar/badges

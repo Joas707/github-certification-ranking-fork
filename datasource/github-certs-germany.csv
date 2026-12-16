@@ -1,4 +1,9 @@
 first_name,middle_name,last_name,badge_count,profile_url
+Magnus,,Gielessen,7,/users/magnus-gielessen/badges
+Till,,Spindler,24,/users/till-spindler/badges
+Igor,,Lakhtenkov,15,/users/igor-lakhtenkov.81d2dd0a/badges
+Yuriy,,Varshavskyy,6,/users/yuriy-varshavskyy/badges
+Maik,,Müller,15,/users/aatmmr/badges
 Norman,,Punge,1,/users/norman-punge.21caf080/badges
 Christoph,,Zapatka,2,/users/christoph-zapatka.744acdf8/badges
 Andreas,,Andorfer,1,/users/andreas-andorfer/badges
@@ -45,21 +50,17 @@ Stefan,,Fries,1,/users/stefan-fries.b7fa9fa0/badges
 Simon,,Lechler,1,/users/simon-lechler/badges
 Patrick,,Cassel,3,/users/patrick-cassel/badges
 Markus,,Walker,2,/users/markus-walker.adb2dcf6/badges
-Magnus,,Gielessen,4,/users/magnus-gielessen/badges
 Jonathan,,Heard,3,/users/jonathan-heard.1201cd56/badges
 Florian,,Assmus,7,/users/florian-assmus/badges
-Till,,Spindler,23,/users/till-spindler/badges
 George,,Kosmidis,1,/users/george-kosmidis/badges
 Kevin,,Leadbeater,2,/users/kevin-leadbeater/badges
 Julian,,Sievers,2,/users/julian-sievers/badges
-Maik,,Müller,14,/users/aatmmr/badges
 Leon,,Sinlik,8,/users/leon-sinlik/badges
 Sandra,,Neff,6,/users/sandra-neff.59a05583/badges
 Kay,,Schneutzer,2,/users/kay-schneutzer.be5c2a8c/badges
 Gennady,,Solomennikov,3,/users/gennady-solomennikov/badges
 DEEPAK,,PANDIT,4,/users/deepak-pandit.92e6b175/badges
 André,,Böttcher,2,/users/andre-bottcher/badges
-Igor,,Lakhtenkov,14,/users/igor-lakhtenkov.81d2dd0a/badges
 Jonas,,Wanninger,2,/users/jonas-wanninger/badges
 Fabian,,Schächter,2,/users/fabian-schachter.f64f8d6a/badges
 Florian,,Eckert,6,/users/florian-eckert.f49f0bb4/badges
@@ -68,7 +69,7 @@ Martin,,Hentschel,3,/users/martin-hentschel.c99bc3da/badges
 Daniel,Richard,Snell,12,/users/daniel-snell.f7bc4ec8/badges
 Chhitiz,,Buchasia,5,/users/chhitiz-buchasia/badges
 Christian,,Twilfer,11,/users/christian-twilfer/badges
-Marius,,Boden,19,/users/marius-boden/badges
+Marius,,Boden,5,/users/marius-boden/badges
 Marko,,Sawall,7,/users/marko-sawall/badges
 Borzenko,,Olena,9,/users/borzenko-olena/badges
 Nico,,Orschel,22,/users/nico-orschel/badges
@@ -125,7 +126,6 @@ Simon,,Keßler,1,/users/simon-kessler.4331d5e5/badges
 Jacobo,,Azmani,1,/users/jacobo-azmani/badges
 Simon,,Pham,1,/users/simon-pham.11010294/badges
 Oliver,,Pürner,1,/users/oliver-purner/badges
-Marcus,,Fenner,2,/users/mfen/badges
 Noah,,Kleinert,1,/users/noah-kleinert.1ab1cc52/badges
 Leon,,Kling,1,/users/leon-kling/badges
 Patrick,,Parthen,1,/users/patrick-parthen/badges
@@ -157,7 +157,7 @@ Frank Thomas,,Müller,1,/users/frank-thomas-muller.8b41081d/badges
 Anand,,Advani,1,/users/anand-advani.21b4d527/badges
 tejassarwajna,,degala,1,/users/tejassarwajna-degala/badges
 Mustafa,,Emal,2,/users/mustafaemal/badges
-Mara,,Kiefer,0,/users/mnkiefer/badges
+Mara,,Kiefer,5,/users/mnkiefer/badges
 Subin,,Mathew,3,/users/subinamathew/badges
 Benjamin,,Thiele,1,/users/benjamin-thiele/badges
 Atif,,Jalal,1,/users/atif-jalal.888a08b7/badges
@@ -216,7 +216,6 @@ Zohaib,,Hassan,1,/users/zohaib-hassan.f13845b2/badges
 Tobias,,Klingenberg,1,/users/tobias-klingenberg/badges
 Marvin,,Kohlmann,1,/users/marvin-kohlmann.ddaa1b90/badges
 Maximilian,,Schnieder,1,/users/maximilian-schnieder/badges
-Yuriy,,Varshavskyy,5,/users/yuriy-varshavskyy/badges
 Zhinoo,,Zobairi,1,/users/zhinoo-zobairi/badges
 Maik,,Mursall,2,/users/maik-mursall/badges
 Razvan,,Tataru,1,/users/razvan-tataru.3565dc2a/badges
