@@ -1,4 +1,5 @@
 first_name,middle_name,last_name,badge_count,profile_url
+Sergio,,Fernández Rubio,3,/users/sergio-fernandez-rubio.a04ec1b9/badges
 ISABEL,,VACAS PAEZ,1,/users/isabel-vacas-paez/badges
 Cristina,,Melendo,1,/users/cristina-melendo/badges
 Carmen,,Duque,1,/users/carmen-duque/badges
@@ -57,7 +58,6 @@ Juanjo,,Carmena Ayuso,1,/users/juanjo-carmena-ayuso/badges
 David,,Oliva Paredes,1,/users/david-oliva-paredes/badges
 Diego,Miguel,Arostegui Galarza,2,/users/diego-miguel-arostegui/badges
 Cristina,,Infante,3,/users/cristina-infante.8c26db5e/badges
-Sergio,,Fernández Rubio,2,/users/sergio-fernandez-rubio.a04ec1b9/badges
 Bohdan,,Cherniak,1,/users/bohdan-cherniak/badges
 Miguel Angel,,Garcia Gomez,1,/users/miguel-angel-garcia-gomez.aa1e6d42/badges
 Raul,,Jimenez Martinez,1,/users/raul-jimenez-martinez/badges
@@ -350,7 +350,7 @@ Mario,,Rodríguez Hernández,5,/users/mario-rodriguez-hernandez/badges
 Jorge,,Quevedo Duran,3,/users/jorge-quevedo-duran/badges
 Javier,,Orbe Díez,1,/users/orbe/badges
 Luis,,Carrascal,5,/users/luis-carrascal/badges
-David,Nevado,Martin,0,/users/david-nevado-martin-pmp-software-it-leader-cloud-mba/badges
+David,Nevado,Martin,2,/users/david-nevado-martin-pmp-software-it-leader-cloud-mba/badges
 Alejandro,,Lazaro Chueca,2,/users/alejandro-lazaro-chueca/badges
 Alonso,,Viñé Barrancos,1,/users/alonso-vine-barrancos/badges
 Víctor Manuel,,Cañada Ojeda,1,/users/victor-manuel-canada-ojeda/badges

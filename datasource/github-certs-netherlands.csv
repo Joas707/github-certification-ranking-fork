@@ -1,9 +1,30 @@
 first_name,middle_name,last_name,badge_count,profile_url
+Hans,,Bakker,1,/users/hansmbakker/badges
+Jesse,,Swart,2,/users/jesse-swart/badges
+Marcel,,de Vries,2,/users/marcel-de-vries.0c79b3ff/badges
+Fokko,,Veegens,16,/users/fokko-veegens/badges
+Rene,,van Osnabrugge,7,/users/rene-van-osnabrugge.8e35eff3/badges
+Matthijs,,van der Veer,4,/users/matthijsvdveer/badges
+Bas,,van de Sande,8,/users/bas-van-de-sande/badges
+Jesse,,Houwing,24,/users/jessehouwing/badges
+Virginia,,Hamra,11,/users/virginia-hamra-2/badges
+Liuba,,Gonta,3,/users/liuba-gonta/badges
+Jasper,,Gilhuis,4,/users/jasper-gilhuis/badges
+Sander,,Trijssenaar,2,/users/trijssenaar/badges
+Dennis,,Thie,18,/users/dennisthie/badges
+Peter,,Szekeli,21,/users/peter-szekeli/badges
+Raymond,,Splinter,19,/users/raymond-splinter/badges
+Robert,,de Veen,2,/users/robert-de-veen/badges
+Hidde,,de Smet,18,/users/hidde-de-smet/badges
+Victor,,de Baare,18,/users/victor-de-baare/badges
+Erick,,Segaar,2,/users/erick-segaar/badges
+Rutger,,Buiteman,2,/users/rutger-buiteman/badges
+Hendrik,,Bruinsma,14,/users/hbruinsma/badges
+Rob,,Bos,23,/users/rob-bos/badges
+Erik,,Oppedijk,8,/users/erik-oppedijk/badges
+Alexandru,,Lazarescu,17,/users/alexandru-lazarescu/badges
 jeanpaul,,keybets,1,/users/jeanpaul-keybets/badges
-Jesse,,Houwing,23,/users/jessehouwing/badges
-Rob,,Bos,22,/users/rob-bos/badges
 Fabian,,Biesheuvel,19,/users/fabian-biesheuvel/badges
-Raymond,,Splinter,18,/users/raymond-splinter/badges
 Douwe,,van de Ruit,1,/users/douwe-van-de-ruit.ad23de50/badges
 Misha,,Krug,1,/users/misha-krug/badges
 Dmytro,,Tielnyi,1,/users/dmytro-tielnyi.8e95ae4d/badges
@@ -42,35 +63,20 @@ Justin,,Bonefaas,9,/users/justin-bonefaas.66bf6b76/badges
 Johan,,van der Hoeven,7,/users/johan-van-der-hoeven/badges
 Clemens,,Clemens.Reijnen@Sogeti.com,2,/users/clemens-clemens-reijnen-sogeti-com/badges
 Joas,,de Groot,21,/users/joas707/badges
-Alexandru,,Lazarescu,16,/users/alexandru-lazarescu/badges
 Anne,,Meijer,16,/users/anne-meijer/badges
-Erik,,Oppedijk,7,/users/erik-oppedijk/badges
-Robert,,de Veen,1,/users/robert-de-veen/badges
-Matthijs,,van der Veer,3,/users/matthijsvdveer/badges
-Victor,,de Baare,17,/users/victor-de-baare/badges
 Gerrit Johannes,,de Graaf,2,/users/gerrit-johannes-de-graaf/badges
-Dennis,,Thie,17,/users/dennisthie/badges
 Joost,,Voskuil,21,/users/joost-voskuil/badges
-Fokko,,Veegens,15,/users/fokko-veegens/badges
-Hidde,,de Smet,17,/users/hidde-de-smet/badges
 Brent,,Beer,1,/users/brent-beer.4ee43dc3/badges
-Hendrik,,Bruinsma,13,/users/hbruinsma/badges
 Rimon,,Oz,18,/users/rimon-oz/badges
-Peter,,Szekeli,20,/users/peter-szekeli/badges
 Virginia,,Hamra,2,/users/v-hamra/badges
 pascal,,Kruijmel,1,/users/pascal-kruijmel/badges
 Samuel Henrique,,van Lenthe,10,/users/samuel-henrique-van-lenthe/badges
-Rene,,van Osnabrugge,6,/users/rene-van-osnabrugge.8e35eff3/badges
 Mark,van der,Burg,12,/users/mark-van-der-burg.22851d3e/badges
 Roderick,,Schoon,2,/users/roderick-schoon/badges
 Marcel,,Groennou,1,/users/marcel-groennou/badges
-Liuba,,Gonta,2,/users/liuba-gonta/badges
-Virginia,,Hamra,10,/users/virginia-hamra-2/badges
-Jasper,,Gilhuis,3,/users/jasper-gilhuis/badges
 Max,,Verhorst,1,/users/max-verhorst/badges
 Zen,,van Riel,1,/users/zen-van-riel/badges
-Bas,,van de Sande,7,/users/bas-van-de-sande/badges
-Remco,,Eissing,0,/users/remco-eissing/badges
+Remco,,Eissing,3,/users/remco-eissing/badges
 Jonathan,,Reid,3,/users/jonathan-reid.a8724287/badges
 Robin,,van Rooij,1,/users/robin-van-rooij/badges
 Maya,,Elasmar,1,/users/maya-elasmar/badges
@@ -282,7 +288,6 @@ Paulien,,Leeuwenburgh,2,/users/paulien-leeuwenburgh/badges
 Maik,,van der Gaag,3,/users/maik-van-der-gaag/badges
 Mike,,Roelofsen,1,/users/mike-roelofsen/badges
 Hussam,,Hadi,1,/users/hussam-hadi/badges
-Erick,,Segaar,1,/users/erick-segaar/badges
 Rafal,,Pieniazek,1,/users/rafal-pieniazek/badges
 Rudy,,van Sloten,1,/users/rdvansloten/badges
 Alica,,Tuskova,1,/users/alica-tuskova/badges
@@ -313,9 +318,7 @@ Thijs,,limmenthijs@gmail.com,1,/users/thijs-limmenthijs-gmail-com/badges
 Nitin,,Bhushan,1,/users/nitin-bhushan.6ec7d2df/badges
 Paul,,van der Ende,1,/users/paul-van-der-ende/badges
 Dylan,,Prins,1,/users/dylan-prins.406f3945/badges
-Rutger,,Buiteman,1,/users/rutger-buiteman/badges
 Hugo,,ter Doest,1,/users/hugo-ter-doest/badges
-Jesse,,Swart,1,/users/jesse-swart/badges
 Dominik,,Bernert,1,/users/dominik-bernert/badges
 Jean,,Helie,1,/users/jean-helie/badges
 Rodrigo,,Moreirao,3,/users/rodrigo-moreirao/badges
@@ -326,7 +329,6 @@ Bart,,Wesselink,3,/users/bart-wesselink.708e1e4f/badges
 Nick,,Nagel,1,/users/nick-nagel.24fceae9/badges
 Peter,,Kwarts,1,/users/peter-kwarts/badges
 Roderick,,Bant,2,/users/roderickbant/badges
-Sander,,Trijssenaar,1,/users/trijssenaar/badges
 Stefan,,Petrushevski,1,/users/stefan-petrushevski.5b791c22/badges
 Tyrone,,Vriesde,1,/users/tyrone-vriesde/badges
 Yulia,,Kriulina (van der Meijs),1,/users/yulia.kriulina/badges
