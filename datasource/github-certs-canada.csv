@@ -1,4 +1,5 @@
 first_name,middle_name,last_name,badge_count,profile_url
+Kaan,,Turgut,23,/users/hkaanturgut/badges
 Ling,,Xing,1,/users/ling-xing.13223353/badges
 Tarık,,Mermer,1,/users/tarik-mermer.eac043d0/badges
 Erin,,Lam,1,/users/erin-lam.4975d418/badges
@@ -22,7 +23,6 @@ Robin,,Jerome,1,/users/robin-jerome.1630bed2/badges
 Shane,,Castle,1,/users/shane-castle/badges
 Arya Sreekumar,,Geetha,1,/users/arya-sreekumar-geetha/badges
 Mihrimah,,Kavas,2,/users/mihrimah/badges
-Kaan,,Turgut,18,/users/hkaanturgut/badges
 Hamza,,Koc,6,/users/hamzakoc/badges
 Erol,,Kavas,9,/users/erol/badges
 Emirhan,,Yildirim,3,/users/emirhan-yildirim.651b19d6/badges
@@ -415,7 +415,7 @@ Thompson,,Ogunbiyi,1,/users/thompson-ogunbiyi/badges
 Kateryna,,Bezpalko,1,/users/kateryna-bezpalko/badges
 Emily,,Franklin,2,/users/emily-franklin.5cbf6a4b/badges
 Gurjot,,Saini,1,/users/gurjot-saini.ecf30c1e/badges
-Raymond,,Kao,3,/users/raymond-kao.12341ebc/badges
+Raymond,,Kao,0,/users/raymond-kao.12341ebc/badges
 Warren,,Blanchet,1,/users/warren-blanchet/badges
 Eileen,,Xue,1,/users/eileenxue/badges
 Neha,,Anand,1,/users/neha-anand.452afff0/badges

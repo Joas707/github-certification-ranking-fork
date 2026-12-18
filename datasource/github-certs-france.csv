@@ -1,4 +1,6 @@
 first_name,middle_name,last_name,badge_count,profile_url
+Olivier,,Delmotte,25,/users/o.delmotte/badges
+Vincent,,Marchal,23,/users/vincent-marchal.87a05753/badges
 Alix,,Tible,1,/users/alix-tible/badges
 Anne-Gaëlle,,DEBROISE,1,/users/anne-gaelle-debroise.7ba5a241/badges
 Nicolas,,Fleury,1,/users/nicolas-fleury/badges
@@ -29,11 +31,9 @@ Cédric,,Noureau,2,/users/cedric-noureau.8854af4b/badges
 Serge,,Baccou,2,/users/serge-baccou/badges
 Pierre-Olivier,,Patin,2,/users/pierre-olivier-patin/badges
 Jeoffrey,,NGO,7,/users/jeoffrey-ngo/badges
-Vincent,,Marchal,22,/users/vincent-marchal.87a05753/badges
 Philippe,,Sollaud,4,/users/philippe-sollaud/badges
-Olivier,,Delmotte,24,/users/o.delmotte/badges
 Lucas,,Ladreyt,4,/users/lucas-ladreyt.5f38abc4/badges
-Ibrahima,,MBODJI,2,/users/ibrahima-mbodji/badges
+Ibrahima,,MBODJI,0,/users/ibrahima-mbodji/badges
 Aurelien,,TOURNIER,2,/users/aurelien-tournier.abef8152/badges
 Marvin,,Pedron,2,/users/marvin-pedron/badges
 Julie,,Quach,1,/users/julie-quach.87dd0a4a/badges
@@ -271,7 +271,7 @@ Romain,,Serre,3,/users/romain-serre/badges
 Jing,,LEI,2,/users/jing-lei.2b00bda0/badges
 LIONEL,,LONKAP TSAMBA,4,/users/lktslionel/badges
 Hippolyte,,KENGNI,1,/users/hippolyte-kengni/badges
-Bangaly,,Kaba,0,/users/bangaly-kaba/badges
+Bangaly,,Kaba,4,/users/bangaly-kaba/badges
 guillaume,,guerard,1,/users/guillaume-guerard/badges
 Imen,,OUNI,1,/users/imen-ouni/badges
 Cedric,,Le Neindre,1,/users/cedric-le-neindre/badges
@@ -304,7 +304,7 @@ Jean-François,,GUEYFFIER,1,/users/jean-francois-gueyffier/badges
 Jérôme,,Djebari,1,/users/jerome-djebari.0a9396a4/badges
 Philippe,,Armando,2,/users/philippe-armando.7c5fa0f9/badges
 Gilles,,Martin,1,/users/gilles-martin-badges/badges
-Jean-Benoit,,Paux,0,/users/jean-benoit-paux/badges
+Jean-Benoit,,Paux,2,/users/jean-benoit-paux/badges
 Kévin,,Lancien,2,/users/kevin-lancien.d5922304/badges
 Amelie,,Clouvel,1,/users/amelie-clouvel.fd22dd8b/badges
 Faisal,,Eddichari,0,/users/faisal-eddichari/badges

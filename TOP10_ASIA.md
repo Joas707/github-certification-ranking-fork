@@ -1,13 +1,13 @@
 # � TOP 10 GitHub Certifications - Asia
 
-> Last updated: December 17, 2026 at 03:48 UTC
+> Last updated: December 18, 2026 at 03:02 UTC
 
 ## 🏆 Top 10 GitHub Certifications Leaders
 
 | Rank | Name | Badges | Company | Country |
 |------|------|--------|---------|---------|
-| 🥇 #1 | [Akshay Algeri](https://www.credly.com/users/akshay-algeri/badges)<br>[Rajesh C N](https://www.credly.com/users/rajesh-c-n/badges) | 21 | Canarys Automations Limited<br>Xebia | India<br>India |
-| 🥈 #2 | [Kuldeep Saini](https://www.credly.com/users/kuldeep-saini.9be84ec9/badges)<br>[Narasimha Kudva](https://www.credly.com/users/narasimha-kudva.d13f4b52/badges) | 20 | Xebia<br>Xebia | India<br>India |
+| 🥇 #1 | [Akshay Algeri](https://www.credly.com/users/akshay-algeri/badges)<br>[Kuldeep Saini](https://www.credly.com/users/kuldeep-saini.9be84ec9/badges)<br>[Rajesh C N](https://www.credly.com/users/rajesh-c-n/badges) | 21 | Canarys Automations Limited<br>Xebia<br>Xebia | India<br>India<br>India |
+| 🥈 #2 | [Narasimha Kudva](https://www.credly.com/users/narasimha-kudva.d13f4b52/badges) | 20 | Xebia | India |
 | 🥉 #3 | [Dasari Ramesh Kumar](https://www.credly.com/users/ramesh.dasari/badges)<br>[Naveen Kunder](https://www.credly.com/users/naveenkunder/badges)<br>[Nuthi Prathyusha](https://www.credly.com/users/nuthi-prathyusha/badges)<br>[Sandeep Doddamani](https://www.credly.com/users/sandeep-doddamani/badges)<br>[Shankaragoud Biradar](https://www.credly.com/users/shankaragoud-biradar.23a05304/badges)<br>[Vinay C](https://www.credly.com/users/vinay-c.f7b7d8ef/badges) | 19 | Xebia<br>Canarys Automations Limited<br>Canarys Automations Limited<br>Canarys Automations Limited<br>Canarys Automations Limited<br>Canarys Automations Limited | India<br>India<br>India<br>India<br>India<br>India |
 | #4 | [Niranjana K](https://www.credly.com/users/niranjana-koni/badges)<br>[Sukumar Poreddy](https://www.credly.com/users/sukumar-poreddy/badges) | 18 | Canarys Automations Limited<br>InfoMagnus | India<br>India |
 | #5 | [GOLLAVATHINI SHESHU](https://www.credly.com/users/gollavathini-sheshu/badges)<br>[Raghavendra Shirashyad](https://www.credly.com/users/raghavendra-shirashyad/badges) | 17 | <br>Canarys Automations Limited | India<br>India |
@@ -24,7 +24,7 @@
 | Rank | Company | Total Badges | Certified Users |
 |------|---------|--------------|-----------------|
 | 🥇 #1 | Canarys Automations Limited | 442 | 28 |
-| 🥈 #2 | Xebia | 95 | 5 |
+| 🥈 #2 | Xebia | 96 | 5 |
 | 🥉 #3 | InfoMagnus | 18 | 1 |
 | #4 | XPT Software | 15 | 1 |
 | #5 | Ivalue Infosolutions Limited | 14 | 1 |
@@ -35,8 +35,8 @@
 
 | Rank | Country | Total Badges | Certified Users |
 |------|---------|--------------|-----------------|
-| 🥇 #1 | India | 12535 | 10000 |
-| 🥈 #2 | Japan | 605 | 427 |
+| 🥇 #1 | India | 12536 | 10000 |
+| 🥈 #2 | Japan | 611 | 428 |
 | 🥉 #3 | Singapore | 308 | 256 |
 | #4 | Sri Lanka | 300 | 284 |
 | #5 | China | 239 | 221 |
@@ -45,8 +45,8 @@
 
 ## 📊 Statistics
 
-- **Total Certified Users**: 12,258
-- **Total Badges Earned**: 15,297
+- **Total Certified Users**: 12,259
+- **Total Badges Earned**: 15,312
 - **Average Badges per User**: 1.25
 - **Highest Badge Count**: 21
 
