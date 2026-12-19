@@ -1,12 +1,13 @@
 first_name,middle_name,last_name,badge_count,profile_url
-Yuriy,,Varshavskyy,10,/users/yuriy-varshavskyy/badges
+Daniel,Richard,Snell,13,/users/daniel-snell.f7bc4ec8/badges
+Yuriy,,Varshavskyy,18,/users/yuriy-varshavskyy/badges
+Marko,,Sawall,12,/users/marko-sawall/badges
 Pascal-Thomas,,Schnetzer,17,/users/pascal-thomas-schnetzer/badges
 Maik,,Müller,20,/users/aatmmr/badges
 Nico,,Orschel,24,/users/nico-orschel/badges
 Martin,,Bauer,1,/users/martin-bauer.12b5de0c/badges
 Michael,,Kokonowskyj,8,/users/mikokono/badges
 Christian,,Twilfer,12,/users/christian-twilfer/badges
-Marko,,Sawall,8,/users/marko-sawall/badges
 Chhitiz,,Buchasia,6,/users/chhitiz-buchasia/badges
 Harald,,Binkle,6,/users/harald-binkle/badges
 Marius,,Boden,20,/users/marius-boden/badges
@@ -75,7 +76,6 @@ Fabian,,Schächter,2,/users/fabian-schachter.f64f8d6a/badges
 Florian,,Eckert,6,/users/florian-eckert.f49f0bb4/badges
 Padma,,Mesa,3,/users/padma-mesa.aa279427/badges
 Martin,,Hentschel,3,/users/martin-hentschel.c99bc3da/badges
-Daniel,Richard,Snell,12,/users/daniel-snell.f7bc4ec8/badges
 Borzenko,,Olena,9,/users/borzenko-olena/badges
 Anirban,,Ghosh,1,/users/anirban-ghosh.22d2d490/badges
 Tobias,,Wittenburg,1,/users/tobias-wittenburg.0c857b00/badges

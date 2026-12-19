@@ -1,4 +1,6 @@
 first_name,middle_name,last_name,badge_count,profile_url
+Alexandru,,Lazarescu,18,/users/alexandru-lazarescu/badges
+Tijmen,,van de Kamp,1,/users/tijmenvdk/badges
 Joas,,de Groot,23,/users/joas707/badges
 Darrel,,Ronald,1,/users/darrel-ronald/badges
 Fokko,,Veegens,17,/users/fokko-veegens/badges
@@ -25,7 +27,6 @@ Rutger,,Buiteman,2,/users/rutger-buiteman/badges
 Hendrik,,Bruinsma,14,/users/hbruinsma/badges
 Rob,,Bos,23,/users/rob-bos/badges
 Erik,,Oppedijk,8,/users/erik-oppedijk/badges
-Alexandru,,Lazarescu,17,/users/alexandru-lazarescu/badges
 jeanpaul,,keybets,1,/users/jeanpaul-keybets/badges
 Fabian,,Biesheuvel,19,/users/fabian-biesheuvel/badges
 Douwe,,van de Ruit,1,/users/douwe-van-de-ruit.ad23de50/badges
@@ -154,7 +155,7 @@ Mark,,Ulanovskyi,1,/users/mark-ulanovskyi/badges
 Danny,,Toorop,1,/users/danny-toorop/badges
 Sebastian,,Orellana,1,/users/sebastian-orellana.5dfbbeea/badges
 Roel,,Traag,2,/users/roel-traag/badges
-Albert,,Tanure,4,/users/albert-tanure/badges
+Albert,,Tanure,0,/users/albert-tanure/badges
 Eric,,Elzinga,1,/users/eric-elzinga.b3e6652e/badges
 Sigrid,,Brouwer-Paarlberg,1,/users/sigrid-brouwer-paarlberg/badges
 Bas,,Klein,1,/users/bas-klein/badges
@@ -179,6 +180,7 @@ Peter,,Diepstraten,1,/users/peter-diepstraten/badges
 Rico,,Montulet,1,/users/rico-montulet/badges
 Sander,,Jochems,2,/users/sander-jochems/badges
 Balaji,,Borlepawar,1,/users/balaji-borlepawar/badges
+Kasun,,Rajapakse,4,/users/kasun-rajapakse/badges
 Stef,,Harmens,3,/users/stef-harmens/badges
 Joris,,Molenaar,3,/users/joris-molenaar/badges
 Daryl,,Stark,2,/users/daryl.stark/badges
