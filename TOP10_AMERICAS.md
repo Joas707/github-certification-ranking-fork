@@ -1,14 +1,14 @@
 # 🗽 TOP 10 GitHub Certifications - Americas
 
-> Last updated: December 19, 2026 at 02:58 UTC
+> Last updated: December 20, 2026 at 02:42 UTC
 
 ## 🏆 Top 10 GitHub Certifications Leaders
 
 | Rank | Name | Badges | Company | Country |
 |------|------|--------|---------|---------|
 | 🥇 #1 | [Gabriel Tramontin](https://www.credly.com/users/gabrieltramontin/badges) | 24 | TD SYNNEX | Brazil |
-| 🥈 #2 | [Felipe Augusto](https://www.credly.com/users/felipementel/badges)<br>[Kaan Turgut](https://www.credly.com/users/hkaanturgut/badges) | 23 | Avanade<br>Lenovo | Brazil<br>Canada |
-| 🥉 #3 | [Andre Dias](https://www.credly.com/users/andredias/badges)<br>[Diego Giglioli](https://www.credly.com/users/diegolisboajj/badges)<br>[Renan Evangelista Pereira](https://www.credly.com/users/renan-evangelista-pereira/badges) | 22 | Avanade<br>Avanade<br>Avanade | Brazil<br>Brazil<br>Brazil |
+| 🥈 #2 | [Andre Dias](https://www.credly.com/users/andredias/badges)<br>[Felipe Augusto](https://www.credly.com/users/felipementel/badges)<br>[Kaan Turgut](https://www.credly.com/users/hkaanturgut/badges) | 23 | Avanade<br>Avanade<br>Lenovo | Brazil<br>Brazil<br>Canada |
+| 🥉 #3 | [Diego Giglioli](https://www.credly.com/users/diegolisboajj/badges)<br>[Renan Evangelista Pereira](https://www.credly.com/users/renan-evangelista-pereira/badges) | 22 | Avanade<br>Avanade | Brazil<br>Brazil |
 | #4 | [Barnes Chism](https://www.credly.com/users/barnes-chism/badges)<br>[Clayton Rodrigues Souza](https://www.credly.com/users/clayton-souza/badges)<br>[David Daniels](https://www.credly.com/users/daviddaniels/badges) | 21 | Xebia<br>Avanade<br>Xebia | United States<br>Brazil<br>United States |
 | #5 | [Evan Allen](https://www.credly.com/users/evan_allen/badges) | 20 | Xebia | United States |
 | #6 | [Matheus Barros](https://www.credly.com/users/matheus-barros.1892a132/badges) | 19 | Avanade | Brazil |
@@ -23,7 +23,7 @@
 
 | Rank | Company | Total Badges | Certified Users |
 |------|---------|--------------|-----------------|
-| 🥇 #1 | Avanade | 229 | 12 |
+| 🥇 #1 | Avanade | 230 | 12 |
 | 🥈 #2 | Xebia | 93 | 5 |
 | 🥉 #3 | TD SYNNEX | 24 | 1 |
 | #4 | Lenovo | 23 | 1 |
@@ -35,8 +35,8 @@
 
 | Rank | Country | Total Badges | Certified Users |
 |------|---------|--------------|-----------------|
-| 🥇 #1 | United States | 4469 | 2981 |
-| 🥈 #2 | Brazil | 2237 | 1565 |
+| 🥇 #1 | United States | 4472 | 2981 |
+| 🥈 #2 | Brazil | 2242 | 1567 |
 | 🥉 #3 | Canada | 810 | 588 |
 | #4 | Mexico | 669 | 487 |
 | #5 | Peru | 499 | 416 |
@@ -45,8 +45,8 @@
 
 ## 📊 Statistics
 
-- **Total Certified Users**: 7,178
-- **Total Badges Earned**: 10,081
+- **Total Certified Users**: 7,177
+- **Total Badges Earned**: 10,080
 - **Average Badges per User**: 1.40
 - **Highest Badge Count**: 24
 

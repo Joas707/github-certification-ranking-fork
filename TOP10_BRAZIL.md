@@ -1,14 +1,14 @@
 # 🇧🇷 TOP 10 GitHub Certifications - Brazil
 
-> Last updated: December 19, 2026 at 02:57 UTC
+> Last updated: December 20, 2026 at 02:41 UTC
 
 ## 🏆 Top 10 GitHub Certifications Leaders
 
 | Rank | Name | Badges | Company | Country |
 |------|------|--------|---------|---------|
 | 🥇 #1 | [Gabriel Tramontin](https://www.credly.com/users/gabrieltramontin/badges) | 24 | TD SYNNEX | Brazil |
-| 🥈 #2 | [Felipe Augusto](https://www.credly.com/users/felipementel/badges) | 23 | Avanade | Brazil |
-| 🥉 #3 | [Andre Dias](https://www.credly.com/users/andredias/badges)<br>[Diego Giglioli](https://www.credly.com/users/diegolisboajj/badges)<br>[Renan Evangelista Pereira](https://www.credly.com/users/renan-evangelista-pereira/badges) | 22 | Avanade<br>Avanade<br>Avanade | Brazil<br>Brazil<br>Brazil |
+| 🥈 #2 | [Andre Dias](https://www.credly.com/users/andredias/badges)<br>[Felipe Augusto](https://www.credly.com/users/felipementel/badges) | 23 | Avanade<br>Avanade | Brazil<br>Brazil |
+| 🥉 #3 | [Diego Giglioli](https://www.credly.com/users/diegolisboajj/badges)<br>[Renan Evangelista Pereira](https://www.credly.com/users/renan-evangelista-pereira/badges) | 22 | Avanade<br>Avanade | Brazil<br>Brazil |
 | #4 | [Clayton Rodrigues Souza](https://www.credly.com/users/clayton-souza/badges) | 21 | Avanade | Brazil |
 | #5 | [Matheus Barros](https://www.credly.com/users/matheus-barros.1892a132/badges) | 19 | Avanade | Brazil |
 | #6 | [Joao Pedro Alexandre Vieira](https://www.credly.com/users/joao-pedro-alexandre-vieira/badges) | 18 | Avanade | Brazil |
@@ -23,7 +23,7 @@
 
 | Rank | Company | Total Badges | Certified Users |
 |------|---------|--------------|-----------------|
-| 🥇 #1 | Avanade | 257 | 14 |
+| 🥇 #1 | Avanade | 258 | 14 |
 | 🥈 #2 | ilegra | 29 | 2 |
 | 🥉 #3 | TD SYNNEX | 24 | 1 |
 | #4 | NTT DATA | 15 | 1 |
@@ -32,8 +32,8 @@
 
 ## 📊 Statistics
 
-- **Total Certified Users**: 1,565
-- **Total Badges Earned**: 2,237
+- **Total Certified Users**: 1,567
+- **Total Badges Earned**: 2,242
 - **Average Badges per User**: 1.43
 - **Highest Badge Count**: 24
 
