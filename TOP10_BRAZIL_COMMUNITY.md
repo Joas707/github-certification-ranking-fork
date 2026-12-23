@@ -1,6 +1,6 @@
 # 🇧🇷 TOP 10 GitHub Certifications - Brazil (Community Only)
 
-> Last updated: December 22, 2026 at 04:47 UTC
+> Last updated: December 23, 2026 at 03:58 UTC
 >
 > This ranking includes only community certifications (excludes partner-exclusive badges).
 >

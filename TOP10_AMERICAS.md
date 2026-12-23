@@ -1,12 +1,12 @@
 # 🗽 TOP 10 GitHub Certifications - Americas
 
-> Last updated: December 22, 2026 at 04:43 UTC
+> Last updated: December 23, 2026 at 03:54 UTC
 
 ## 🏆 Top 10 GitHub Certifications Leaders
 
 | Rank | Name | Badges | Company | Country |
 |------|------|--------|---------|---------|
-| 🥇 #1 | [Gabriel Tramontin](https://www.credly.com/users/gabrieltramontin/badges) | 24 | TD SYNNEX | Brazil |
+| 🥇 #1 | [Gabriel Tramontin](https://www.credly.com/users/gabrieltramontin/badges) | 25 | TD SYNNEX | Brazil |
 | 🥈 #2 | [Andre Dias](https://www.credly.com/users/andredias/badges)<br>[Felipe Augusto](https://www.credly.com/users/felipementel/badges)<br>[Kaan Turgut](https://www.credly.com/users/hkaanturgut/badges) | 23 | Avanade<br>Avanade<br>Lenovo | Brazil<br>Brazil<br>Canada |
 | 🥉 #3 | [Diego Giglioli](https://www.credly.com/users/diegolisboajj/badges)<br>[Renan Evangelista Pereira](https://www.credly.com/users/renan-evangelista-pereira/badges) | 22 | Avanade<br>Avanade | Brazil<br>Brazil |
 | #4 | [Barnes Chism](https://www.credly.com/users/barnes-chism/badges)<br>[Clayton Rodrigues Souza](https://www.credly.com/users/clayton-souza/badges)<br>[David Daniels](https://www.credly.com/users/daviddaniels/badges) | 21 | Xebia<br>Avanade<br>Xebia | United States<br>Brazil<br>United States |
@@ -25,7 +25,7 @@
 |------|---------|--------------|-----------------|
 | 🥇 #1 | Avanade | 230 | 12 |
 | 🥈 #2 | Xebia | 93 | 5 |
-| 🥉 #3 | TD SYNNEX | 24 | 1 |
+| 🥉 #3 | TD SYNNEX | 25 | 1 |
 | #4 | Lenovo | 23 | 1 |
 | #5 | ilegra<br>NTT DATA | 15 | 1<br>1 |
 
@@ -35,20 +35,20 @@
 
 | Rank | Country | Total Badges | Certified Users |
 |------|---------|--------------|-----------------|
-| 🥇 #1 | United States | 4471 | 2981 |
-| 🥈 #2 | Brazil | 2249 | 1567 |
-| 🥉 #3 | Canada | 810 | 588 |
-| #4 | Mexico | 669 | 487 |
+| 🥇 #1 | United States | 4475 | 2982 |
+| 🥈 #2 | Brazil | 2251 | 1568 |
+| 🥉 #3 | Canada | 801 | 587 |
+| #4 | Mexico | 675 | 487 |
 | #5 | Peru | 499 | 416 |
 
 ---
 
 ## 📊 Statistics
 
-- **Total Certified Users**: 7,181
-- **Total Badges Earned**: 10,095
+- **Total Certified Users**: 7,182
+- **Total Badges Earned**: 10,098
 - **Average Badges per User**: 1.41
-- **Highest Badge Count**: 24
+- **Highest Badge Count**: 25
 
 ---
 

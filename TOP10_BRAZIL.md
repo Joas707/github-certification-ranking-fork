@@ -1,12 +1,12 @@
 # 🇧🇷 TOP 10 GitHub Certifications - Brazil
 
-> Last updated: December 22, 2026 at 04:42 UTC
+> Last updated: December 23, 2026 at 03:54 UTC
 
 ## 🏆 Top 10 GitHub Certifications Leaders
 
 | Rank | Name | Badges | Company | Country |
 |------|------|--------|---------|---------|
-| 🥇 #1 | [Gabriel Tramontin](https://www.credly.com/users/gabrieltramontin/badges) | 24 | TD SYNNEX | Brazil |
+| 🥇 #1 | [Gabriel Tramontin](https://www.credly.com/users/gabrieltramontin/badges) | 25 | TD SYNNEX | Brazil |
 | 🥈 #2 | [Andre Dias](https://www.credly.com/users/andredias/badges)<br>[Felipe Augusto](https://www.credly.com/users/felipementel/badges) | 23 | Avanade<br>Avanade | Brazil<br>Brazil |
 | 🥉 #3 | [Diego Giglioli](https://www.credly.com/users/diegolisboajj/badges)<br>[Renan Evangelista Pereira](https://www.credly.com/users/renan-evangelista-pereira/badges) | 22 | Avanade<br>Avanade | Brazil<br>Brazil |
 | #4 | [Clayton Rodrigues Souza](https://www.credly.com/users/clayton-souza/badges) | 21 | Avanade | Brazil |
@@ -25,17 +25,17 @@
 |------|---------|--------------|-----------------|
 | 🥇 #1 | Avanade | 258 | 14 |
 | 🥈 #2 | ilegra | 29 | 2 |
-| 🥉 #3 | TD SYNNEX | 24 | 1 |
+| 🥉 #3 | TD SYNNEX | 25 | 1 |
 | #4 | NTT DATA | 15 | 1 |
 
 ---
 
 ## 📊 Statistics
 
-- **Total Certified Users**: 1,567
-- **Total Badges Earned**: 2,249
+- **Total Certified Users**: 1,568
+- **Total Badges Earned**: 2,251
 - **Average Badges per User**: 1.44
-- **Highest Badge Count**: 24
+- **Highest Badge Count**: 25
 
 ---
 
