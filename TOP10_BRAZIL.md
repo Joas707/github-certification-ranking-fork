@@ -1,6 +1,6 @@
 # 🇧🇷 TOP 10 GitHub Certifications - Brazil
 
-> Last updated: December 23, 2026 at 03:54 UTC
+> Last updated: December 24, 2026 at 03:58 UTC
 
 ## 🏆 Top 10 GitHub Certifications Leaders
 
@@ -15,7 +15,7 @@
 | #7 | [Andre Nunes](https://www.credly.com/users/andre-nunes.0d03ef9b/badges)<br>[Leonardo Vizagre](https://www.credly.com/users/leonardo.vizagre/badges)<br>[Luana Corrêa Vieira](https://www.credly.com/users/luana-vieira.36aca490/badges) | 17 | Avanade<br>Avanade<br>Avanade | Brazil<br>Brazil<br>Brazil |
 | #8 | [Caio Vianna Vieira](https://www.credly.com/users/caio-vianna.b6440384/badges) | 16 | Avanade | Brazil |
 | #9 | [Daniel Alonso Oliveira Soares](https://www.credly.com/users/dalonsw/badges)<br>[Davi Santos](https://www.credly.com/users/davisantos/badges)<br>[Jânio Santos](https://www.credly.com/users/janio-santos-silva/badges) | 15 | ilegra<br>Avanade<br>NTT DATA | Brazil<br>Brazil<br>Brazil |
-| #10 | [Francisco Nascimento](https://www.credly.com/users/francisco-nascimento.f7a5a9f3/badges)<br>[Lucas Ludicsa](https://www.credly.com/users/lucas-ludicsa/badges)<br>[Yan Borowski Machado](https://www.credly.com/users/yan-borowski-machado/badges) | 14 | Avanade<br>ilegra<br>Avanade | Brazil<br>Brazil<br>Brazil |
+| #10 | [Francisco Nascimento](https://www.credly.com/users/francisco-nascimento.f7a5a9f3/badges)<br>[Lucas Ludicsa](https://www.credly.com/users/lucas-ludicsa/badges)<br>[Marconi Hastenreiter do Espirito Santo](https://www.credly.com/users/marconi-hastenreiter-do-espirito-santo/badges)<br>[Yan Borowski Machado](https://www.credly.com/users/yan-borowski-machado/badges) | 14 | Avanade<br>ilegra<br>DCIT Tecnologia<br>Avanade | Brazil<br>Brazil<br>Brazil<br>Brazil |
 
 ---
 
@@ -27,13 +27,14 @@
 | 🥈 #2 | ilegra | 29 | 2 |
 | 🥉 #3 | TD SYNNEX | 25 | 1 |
 | #4 | NTT DATA | 15 | 1 |
+| #5 | DCIT Tecnologia | 14 | 1 |
 
 ---
 
 ## 📊 Statistics
 
 - **Total Certified Users**: 1,568
-- **Total Badges Earned**: 2,251
+- **Total Badges Earned**: 2,257
 - **Average Badges per User**: 1.44
 - **Highest Badge Count**: 25
 
