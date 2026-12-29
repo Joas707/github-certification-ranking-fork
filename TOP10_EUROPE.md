@@ -1,6 +1,6 @@
 # 🇪🇺 TOP 10 GitHub Certifications - Europe
 
-> Last updated: December 28, 2026 at 03:44 UTC
+> Last updated: December 29, 2026 at 05:11 UTC
 
 ## 🏆 Top 10 GitHub Certifications Leaders
 
@@ -35,9 +35,9 @@
 
 | Rank | Country | Total Badges | Certified Users |
 |------|---------|--------------|-----------------|
-| 🥇 #1 | United Kingdom | 1152 | 808 |
+| 🥇 #1 | United Kingdom | 1151 | 808 |
 | 🥈 #2 | Netherlands | 846 | 346 |
-| 🥉 #3 | Germany | 727 | 403 |
+| 🥉 #3 | Germany | 731 | 405 |
 | #4 | Spain | 686 | 500 |
 | #5 | Poland | 523 | 316 |
 
@@ -45,8 +45,8 @@
 
 ## 📊 Statistics
 
-- **Total Certified Users**: 4,535
-- **Total Badges Earned**: 7,151
+- **Total Certified Users**: 4,539
+- **Total Badges Earned**: 7,157
 - **Average Badges per User**: 1.58
 - **Highest Badge Count**: 25
 
