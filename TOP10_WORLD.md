@@ -1,12 +1,12 @@
 # 🌍 TOP 10 GitHub Certifications - Global
 
-> Last updated: December 31, 2026 at 04:10 UTC
+> Last updated: January 01, 2027 at 04:27 UTC
 
 ## 🏆 Top 10 GitHub Certifications Leaders
 
 | Rank | Name | Badges | Company | Country |
 |------|------|--------|---------|---------|
-| 🥇 #1 | [Gabriel Tramontin](https://www.credly.com/users/gabrieltramontin/badges) | 25 | TD SYNNEX | Brazil |
+| 🥇 #1 | [Gabriel Tramontin](https://www.credly.com/users/gabrieltramontin/badges)<br>[Olivier Delmotte](https://www.credly.com/users/o.delmotte/badges) | 25 | TD SYNNEX<br>Avanade | Brazil<br>France |
 | 🥈 #2 | [Jesse Houwing](https://www.credly.com/users/jessehouwing/badges)<br>[Madis Kõosaar](https://www.credly.com/users/madis-koosaar/badges)<br>[Nico Orschel](https://www.credly.com/users/nico-orschel/badges)<br>[Till Spindler](https://www.credly.com/users/till-spindler/badges) | 24 | Xebia<br>Eficode<br>Xebia<br>Eficode | Netherlands<br>Estonia<br>Germany<br>Germany |
 | 🥉 #3 | [Andre Dias](https://www.credly.com/users/andredias/badges)<br>[Felipe Augusto](https://www.credly.com/users/felipementel/badges)<br>[Joas de Groot](https://www.credly.com/users/joas707/badges)<br>[Kaan Turgut](https://www.credly.com/users/hkaanturgut/badges)<br>[Rob Bos](https://www.credly.com/users/rob-bos/badges)<br>[Vincent Marchal](https://www.credly.com/users/vincent-marchal.87a05753/badges) | 23 | Avanade<br>Avanade<br>Xebia<br>Lenovo<br>Xebia<br>Avanade | Brazil<br>Brazil<br>Netherlands<br>Canada<br>Netherlands<br>France |
 | #4 | [Diego Giglioli](https://www.credly.com/users/diegolisboajj/badges)<br>[Mathias Olausson](https://www.credly.com/users/mathias-olausson/badges)<br>[Renan Evangelista Pereira](https://www.credly.com/users/renan-evangelista-pereira/badges) | 22 | Avanade<br>Eficode<br>Avanade | Brazil<br>Sweden<br>Brazil |
@@ -24,8 +24,8 @@
 | Rank | Company | Total Badges | Certified Users |
 |------|---------|--------------|-----------------|
 | 🥇 #1 | Xebia | 453 | 23 |
-| 🥈 #2 | Canarys Automations Limited | 279 | 16 |
-| 🥉 #3 | Avanade | 274 | 14 |
+| 🥈 #2 | Avanade | 299 | 15 |
+| 🥉 #3 | Canarys Automations Limited | 279 | 16 |
 | #4 | Eficode | 146 | 7 |
 | #5 | Delta-N | 40 | 2 |
 
@@ -36,17 +36,17 @@
 | Rank | Country | Total Badges | Certified Users |
 |------|---------|--------------|-----------------|
 | 🥇 #1 | India | 12538 | 10000 |
-| 🥈 #2 | United States | 4476 | 2985 |
-| 🥉 #3 | Brazil | 2257 | 1568 |
-| #4 | United Kingdom | 1152 | 808 |
+| 🥈 #2 | United States | 4479 | 2985 |
+| 🥉 #3 | Brazil | 2258 | 1569 |
+| #4 | United Kingdom | 1153 | 808 |
 | #5 | Netherlands | 846 | 346 |
 
 ---
 
 ## 📊 Statistics
 
-- **Total Certified Users**: 25,796
-- **Total Badges Earned**: 34,843
+- **Total Certified Users**: 25,800
+- **Total Badges Earned**: 34,881
 - **Average Badges per User**: 1.35
 - **Highest Badge Count**: 25
 

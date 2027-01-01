@@ -1,21 +1,21 @@
 # 🇪🇺 TOP 10 GitHub Certifications - Europe
 
-> Last updated: December 31, 2026 at 04:08 UTC
+> Last updated: January 01, 2027 at 04:25 UTC
 
 ## 🏆 Top 10 GitHub Certifications Leaders
 
 | Rank | Name | Badges | Company | Country |
 |------|------|--------|---------|---------|
-| 🥇 #1 | [Jesse Houwing](https://www.credly.com/users/jessehouwing/badges)<br>[Madis Kõosaar](https://www.credly.com/users/madis-koosaar/badges)<br>[Nico Orschel](https://www.credly.com/users/nico-orschel/badges)<br>[Till Spindler](https://www.credly.com/users/till-spindler/badges) | 24 | Xebia<br>Eficode<br>Xebia<br>Eficode | Netherlands<br>Estonia<br>Germany<br>Germany |
-| 🥈 #2 | [Joas de Groot](https://www.credly.com/users/joas707/badges)<br>[Rob Bos](https://www.credly.com/users/rob-bos/badges)<br>[Vincent Marchal](https://www.credly.com/users/vincent-marchal.87a05753/badges) | 23 | Xebia<br>Xebia<br>Avanade | Netherlands<br>Netherlands<br>France |
-| 🥉 #3 | [Mathias Olausson](https://www.credly.com/users/mathias-olausson/badges) | 22 | Eficode | Sweden |
-| #4 | [Heidi Koivisto](https://www.credly.com/users/heidi-koivisto.dd513e2c/badges)<br>[Joost Voskuil](https://www.credly.com/users/joost-voskuil/badges)<br>[Maik Müller](https://www.credly.com/users/aatmmr/badges)<br>[Peter Szekeli](https://www.credly.com/users/peter-szekeli/badges) | 21 | Eficode<br>Delta-N<br>Eficode<br>Xebia | Finland<br>Netherlands<br>Germany<br>Netherlands |
-| #5 | [Marius Boden](https://www.credly.com/users/marius-boden/badges) | 20 | Xebia | Germany |
-| #6 | [Fabian Biesheuvel](https://www.credly.com/users/fabian-biesheuvel/badges)<br>[Julien Lebutte](https://www.credly.com/users/julienlebutte/badges)<br>[Patrycja Kozak](https://www.credly.com/users/patrycja-kozak.2a2cf477/badges)<br>[Raymond Splinter](https://www.credly.com/users/raymond-splinter/badges)<br>[Sujith Quintelier](https://www.credly.com/users/sujith/badges) | 19 | Delta-N<br>Avanade<br>SoftwareOne<br>Xebia<br>Microsoft | Netherlands<br>Belgium<br>Poland<br>Netherlands<br>Belgium |
-| #7 | [Alexandru Lazarescu](https://www.credly.com/users/alexandru-lazarescu/badges)<br>[Dennis Thie](https://www.credly.com/users/dennisthie/badges)<br>[Hidde de Smet](https://www.credly.com/users/hidde-de-smet/badges)<br>[Rimon Oz](https://www.credly.com/users/rimon-oz/badges)<br>[Victor de Baare](https://www.credly.com/users/victor-de-baare/badges)<br>[Yuriy Varshavskyy](https://www.credly.com/users/yuriy-varshavskyy/badges) | 18 | Xebia<br>Xebia<br>Xebia<br><br>Xebia<br>Xebia | Netherlands<br>Netherlands<br>Netherlands<br>Netherlands<br>Netherlands<br>Germany |
-| #8 | [Anne Meijer](https://www.credly.com/users/anne-meijer/badges)<br>[Fokko Veegens](https://www.credly.com/users/fokko-veegens/badges)<br>[Logan Farci](https://www.credly.com/users/logan-farci/badges)<br>[Magnus Timner](https://www.credly.com/users/magnus-timner.ddd6329c/badges)<br>[Pascal-Thomas Schnetzer](https://www.credly.com/users/pascal-thomas-schnetzer/badges)<br>[Toni Laakso](https://www.credly.com/users/toni-laakso/badges) | 17 | Xebia<br>Xebia<br>Avanade<br>Eficode<br>Eficode<br>TLXO Creative Services | Netherlands<br>Netherlands<br>Belgium<br>Sweden<br>Germany<br>Finland |
-| #9 | [Harald Binkle](https://www.credly.com/users/harald-binkle/badges) | 16 | Xebia | Germany |
-| #10 | [Igor Lakhtenkov](https://www.credly.com/users/igor-lakhtenkov.81d2dd0a/badges) | 15 |  | Germany |
+| 🥇 #1 | [Olivier Delmotte](https://www.credly.com/users/o.delmotte/badges) | 25 | Avanade | France |
+| 🥈 #2 | [Jesse Houwing](https://www.credly.com/users/jessehouwing/badges)<br>[Madis Kõosaar](https://www.credly.com/users/madis-koosaar/badges)<br>[Nico Orschel](https://www.credly.com/users/nico-orschel/badges)<br>[Till Spindler](https://www.credly.com/users/till-spindler/badges) | 24 | Xebia<br>Eficode<br>Xebia<br>Eficode | Netherlands<br>Estonia<br>Germany<br>Germany |
+| 🥉 #3 | [Joas de Groot](https://www.credly.com/users/joas707/badges)<br>[Rob Bos](https://www.credly.com/users/rob-bos/badges)<br>[Vincent Marchal](https://www.credly.com/users/vincent-marchal.87a05753/badges) | 23 | Xebia<br>Xebia<br>Avanade | Netherlands<br>Netherlands<br>France |
+| #4 | [Mathias Olausson](https://www.credly.com/users/mathias-olausson/badges) | 22 | Eficode | Sweden |
+| #5 | [Heidi Koivisto](https://www.credly.com/users/heidi-koivisto.dd513e2c/badges)<br>[Joost Voskuil](https://www.credly.com/users/joost-voskuil/badges)<br>[Maik Müller](https://www.credly.com/users/aatmmr/badges)<br>[Peter Szekeli](https://www.credly.com/users/peter-szekeli/badges) | 21 | Eficode<br>Delta-N<br>Eficode<br>Xebia | Finland<br>Netherlands<br>Germany<br>Netherlands |
+| #6 | [Marius Boden](https://www.credly.com/users/marius-boden/badges) | 20 | Xebia | Germany |
+| #7 | [Fabian Biesheuvel](https://www.credly.com/users/fabian-biesheuvel/badges)<br>[Julien Lebutte](https://www.credly.com/users/julienlebutte/badges)<br>[Patrycja Kozak](https://www.credly.com/users/patrycja-kozak.2a2cf477/badges)<br>[Raymond Splinter](https://www.credly.com/users/raymond-splinter/badges)<br>[Sujith Quintelier](https://www.credly.com/users/sujith/badges) | 19 | Delta-N<br>Avanade<br>SoftwareOne<br>Xebia<br>Microsoft | Netherlands<br>Belgium<br>Poland<br>Netherlands<br>Belgium |
+| #8 | [Alexandru Lazarescu](https://www.credly.com/users/alexandru-lazarescu/badges)<br>[Dennis Thie](https://www.credly.com/users/dennisthie/badges)<br>[Hidde de Smet](https://www.credly.com/users/hidde-de-smet/badges)<br>[Rimon Oz](https://www.credly.com/users/rimon-oz/badges)<br>[Victor de Baare](https://www.credly.com/users/victor-de-baare/badges)<br>[Yuriy Varshavskyy](https://www.credly.com/users/yuriy-varshavskyy/badges) | 18 | Xebia<br>Xebia<br>Xebia<br><br>Xebia<br>Xebia | Netherlands<br>Netherlands<br>Netherlands<br>Netherlands<br>Netherlands<br>Germany |
+| #9 | [Anne Meijer](https://www.credly.com/users/anne-meijer/badges)<br>[Fokko Veegens](https://www.credly.com/users/fokko-veegens/badges)<br>[Logan Farci](https://www.credly.com/users/logan-farci/badges)<br>[Magnus Timner](https://www.credly.com/users/magnus-timner.ddd6329c/badges)<br>[Pascal-Thomas Schnetzer](https://www.credly.com/users/pascal-thomas-schnetzer/badges)<br>[Toni Laakso](https://www.credly.com/users/toni-laakso/badges) | 17 | Xebia<br>Xebia<br>Avanade<br>Eficode<br>Eficode<br>TLXO Creative Services | Netherlands<br>Netherlands<br>Belgium<br>Sweden<br>Germany<br>Finland |
+| #10 | [Harald Binkle](https://www.credly.com/users/harald-binkle/badges) | 16 | Xebia | Germany |
 
 ---
 
@@ -25,7 +25,7 @@
 |------|---------|--------------|-----------------|
 | 🥇 #1 | Xebia | 294 | 15 |
 | 🥈 #2 | Eficode | 146 | 7 |
-| 🥉 #3 | Avanade | 59 | 3 |
+| 🥉 #3 | Avanade | 84 | 4 |
 | #4 | Delta-N | 40 | 2 |
 | #5 | Microsoft<br>SoftwareOne | 19 | 1<br>1 |
 
@@ -35,9 +35,9 @@
 
 | Rank | Country | Total Badges | Certified Users |
 |------|---------|--------------|-----------------|
-| 🥇 #1 | United Kingdom | 1152 | 808 |
+| 🥇 #1 | United Kingdom | 1153 | 808 |
 | 🥈 #2 | Netherlands | 846 | 346 |
-| 🥉 #3 | Germany | 733 | 406 |
+| 🥉 #3 | Germany | 748 | 408 |
 | #4 | Spain | 686 | 500 |
 | #5 | Poland | 523 | 316 |
 
@@ -45,10 +45,10 @@
 
 ## 📊 Statistics
 
-- **Total Certified Users**: 4,541
-- **Total Badges Earned**: 7,144
-- **Average Badges per User**: 1.57
-- **Highest Badge Count**: 24
+- **Total Certified Users**: 4,543
+- **Total Badges Earned**: 7,177
+- **Average Badges per User**: 1.58
+- **Highest Badge Count**: 25
 
 ---
 
